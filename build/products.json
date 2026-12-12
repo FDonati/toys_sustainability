@@ -1,0 +1,1713 @@
+[
+ {
+  "cat": "CONSTRUCTION",
+  "name": "UBERSTIX",
+  "h2": "ÜBERSTIX®",
+  "desc": [
+   "<i>Überstix®</i> is a toy based on an assembly system that brings into play elements foreign to the typical industrial children's toy. It teaches children to see new value in what is usually considered waste, turning it into something completely new and useful for play. Its great flexibility lets both children over 7 and adults enjoy building. The shapes are very varied, from the simple <i>Pirate Ship</i> to New York's Chrysler Building. It is a toy with high educational content, great flexibility and easy recyclability, thanks to its simple modules and its use of polyethylene. The pieces, however, are easily lost. <i>Überstix®</i> can be used with waste such as plastic bottles, caps, straws, paper clips and much more. It can also be combined with 8 other construction systems from other brands, including Meccano® and Lego®."
+  ],
+  "meta": [
+   "www.uberstix.com",
+   "+7 | Pirate Ship $17.99 | 145 pcs",
+   "Made in China"
+  ],
+  "pos": [
+   {
+    "f": "life",
+    "t": "Reprocessable"
+   },
+   {
+    "f": "life",
+    "t": "Exchange/Gift"
+   },
+   {
+    "f": "life",
+    "t": "Heirloom potential"
+   },
+   {
+    "f": "flexibility",
+    "t": "Multiform"
+   },
+   {
+    "f": "flexibility",
+    "t": "Adaptable"
+   },
+   {
+    "f": "flexibility",
+    "t": "Can be assembled with other products and salvaged objects"
+   },
+   {
+    "f": "energy",
+    "t": "Polyethylene"
+   },
+   {
+    "f": "education",
+    "t": "Recycling/Reuse"
+   },
+   {
+    "f": "education",
+    "t": "Zero waste"
+   },
+   {
+    "f": "modularity",
+    "t": "Modularity"
+   }
+  ],
+  "neg": [
+   {
+    "f": "modularity",
+    "t": "Pieces easily lost"
+   },
+   {
+    "f": "origin",
+    "t": "Made in China for the Western market"
+   }
+  ],
+  "img": "p024_115.webp",
+  "extra": [],
+  "quote": "Modularity is intrinsic to construction toys; it gives very high play flexibility and makes the product simpler to produce, dispose of and transport.",
+  "tp": 23,
+  "m": {
+   "url": "www.uberstix.com",
+   "age": "+7",
+   "price": "Pirate Ship $17.99 · 145 pcs",
+   "made": "Made in China",
+   "designer": null,
+   "profile": false,
+   "notes": []
+  }
+ },
+ {
+  "cat": "CONSTRUCTION",
+  "name": "CITIBLOCS",
+  "h2": "CITIBLOCS",
+  "desc": [
+   "<i>Citiblocs</i> is a very simple construction system with no interlocking parts. The module is a rectangular block designed to give the best structural performance; the aim is to build a stable structure. The possible shapes are extremely varied, and the company particularly suggests building tower blocks. The materials are certified by the <i>Forest Stewardship Council (FSC)</i>, and the wood receives no surface coating. It comes from radiata pine, which grows very fast (especially in New Zealand) and is very light. Under optimal conditions, radiata pine can reach 60 m in 25–30 years. Once harvested, the wood is made into <i>Citiblocs</i> in Vietnam. It is a long-lived product, but if users one day decide to get rid of it, they will find collection and recycling systems hard to access."
+  ],
+  "meta": [
+   "www.citiblocs.com",
+   "+3 | Box 52 pcs $15 | Box 1000 pcs $350"
+  ],
+  "pos": [
+   {
+    "f": "life",
+    "t": "Exchange/Gift"
+   },
+   {
+    "f": "life",
+    "t": "Heirloom potential"
+   },
+   {
+    "f": "education",
+    "t": "Breaks down into simple systems"
+   },
+   {
+    "f": "energy",
+    "t": "Untreated FSC radiata pine wood"
+   },
+   {
+    "f": "flexibility",
+    "t": "Multiform"
+   }
+  ],
+  "neg": [
+   {
+    "f": "origin",
+    "t": "Made in Vietnam with New Zealand wood for the Western market"
+   },
+   {
+    "f": "life",
+    "t": "Collection and reprocessing hard for the user to access"
+   }
+  ],
+  "img": "p024_117.webp",
+  "extra": [],
+  "quote": "Modularity is intrinsic to construction toys; it gives very high play flexibility and makes the product simpler to produce, dispose of and transport.",
+  "tp": 23,
+  "m": {
+   "url": "www.citiblocs.com",
+   "age": "+3",
+   "price": "Box 52 pcs $15 · Box 1000 pcs $350",
+   "made": null,
+   "designer": null,
+   "profile": false,
+   "notes": []
+  }
+ },
+ {
+  "cat": "BOARD GAMES",
+  "name": "RED WOOD GREEN CARDS",
+  "h2": "RED WOOD GREEN CARDS ©",
+  "desc": [
+   "This deck of cards proves that any everyday object can be produced sustainably without changing our system of values or imposing unreasonable costs on families or producers. <i>Red Wood ©</i> is the retail company of <i>Richard Edward Ltd©</i>, a London-based printer of board games. Its clients include companies of the calibre of Disney©, and it regularly handles the British production of Monopoly©. Red Wood Green Cards are FSC (Forest Stewardship Council) certified and made entirely in the United Kingdom, although the characteristics of the colours and inks used are not very clear."
+  ],
+  "meta": [
+   "www.redwoodcards.co.uk",
+   "+10 | 3,99£",
+   "DESIGNER | WaterHouse D&A",
+   "PRODUCT PROFILE | Eco-sustainable"
+  ],
+  "pos": [
+   {
+    "f": "energy",
+    "t": "FSC paper"
+   },
+   {
+    "f": "origin",
+    "t": "Made in UK"
+   },
+   {
+    "f": "life",
+    "t": "Longevity"
+   },
+   {
+    "f": "life",
+    "t": "Traditional"
+   },
+   {
+    "f": "life",
+    "t": "Reprocessable"
+   },
+   {
+    "f": "life",
+    "t": "Exchange/Gift"
+   },
+   {
+    "f": "packaging",
+    "t": "Matches the size of the product"
+   }
+  ],
+  "neg": [
+   {
+    "f": "energy",
+    "t": "Type of ink not clearly stated"
+   }
+  ],
+  "img": "p026_144.webp",
+  "extra": [],
+  "quote": "“The United Kingdom seems to be strongly committed to producing toys from certified paper, much less so with other kinds of material”",
+  "tp": 25,
+  "m": {
+   "url": "www.redwoodcards.co.uk",
+   "age": "+10",
+   "price": "3,99£",
+   "made": null,
+   "designer": "WaterHouse D&A",
+   "profile": true,
+   "notes": []
+  }
+ },
+ {
+  "cat": "BOARD GAMES",
+  "name": "PLAYRETHINK",
+  "h2": "PLAYRETHINK",
+  "desc": [
+   "<i>Playrethink</i> is a timed game built around teaching the recovery, repurposing and reuse of everyday objects. The toy consists of cards showing objects to be “rethought” and a wheel divided into coloured segments that tells players which card to draw. The packaging itself becomes part of the toy, acting as the spinning base. <i>Playrethink</i> is made in the United Kingdom, entirely from <i>FSC</i> paper, and printed with vegetable inks. The product's longevity is ensured by the option of buying the game cards separately, although a large number is already supplied (98 pcs)."
+  ],
+  "meta": [
+   "www.playrethink.com",
+   "+12 | 24,95£",
+   "PRODUCT PROFILE | Eco-sustainable"
+  ],
+  "pos": [
+   {
+    "f": "packaging",
+    "t": "Packaging is the product itself"
+   },
+   {
+    "f": "energy",
+    "t": "FSC paper"
+   },
+   {
+    "f": "energy",
+    "t": "Vegetable-based inks"
+   },
+   {
+    "f": "origin",
+    "t": "Made in UK"
+   },
+   {
+    "f": "education",
+    "t": "Revaluation Reworking everyday objects"
+   },
+   {
+    "f": "life",
+    "t": "Longevity"
+   },
+   {
+    "f": "life",
+    "t": "Reprocessable"
+   },
+   {
+    "f": "life",
+    "t": "Exchange/Gift"
+   }
+  ],
+  "neg": [],
+  "img": "p026_142.webp",
+  "extra": [],
+  "quote": "“The United Kingdom seems to be strongly committed to producing toys from certified paper, much less so with other kinds of material”",
+  "tp": 25,
+  "m": {
+   "url": "www.playrethink.com",
+   "age": "+12",
+   "price": "24,95£",
+   "made": null,
+   "designer": null,
+   "profile": true,
+   "notes": []
+  }
+ },
+ {
+  "cat": "OUTDOOR",
+  "name": "JUMP ROPE",
+  "h2": "JUMP ROPE",
+  "desc": [
+   "<i>Green Toys Inc.</i> is a young toy company based in California. The big idea behind it is where its production material comes from: the company buys polyethylene milk containers from California's separate-collection firms and reprocesses them for production. Its products are distributed only in North America. <i>Jump Rope</i> consists of two plastic handles that can be opened to adjust or replace the rope, which is made of 100% organic cotton. The company regularly undergoes voluntary safety testing and has completely eliminated lead, bisphenol A and fragrances."
+  ],
+  "meta": [
+   "www.greentoys.com",
+   "+5 | 9,99$",
+   "PRODUCT PROFILE | Eco-sustainable"
+  ],
+  "pos": [
+   {
+    "f": "life",
+    "t": "Traditional"
+   },
+   {
+    "f": "life",
+    "t": "Reprocessable"
+   },
+   {
+    "f": "life",
+    "t": "Exchange/Gift"
+   },
+   {
+    "f": "packaging",
+    "t": "Essential"
+   },
+   {
+    "f": "packaging",
+    "t": "Single-material"
+   },
+   {
+    "f": "packaging",
+    "t": "Recycled paper"
+   },
+   {
+    "f": "energy",
+    "t": "Secondary raw material"
+   },
+   {
+    "f": "energy",
+    "t": "Polyethylene"
+   },
+   {
+    "f": "energy",
+    "t": "Milk bottles"
+   },
+   {
+    "f": "energy",
+    "t": "Organic cotton (rope)"
+   },
+   {
+    "f": "modularity",
+    "t": "Rope easily replaced if it breaks"
+   },
+   {
+    "f": "origin",
+    "t": "Made in California"
+   },
+   {
+    "f": "origin",
+    "t": "Distributed only in"
+   },
+   {
+    "f": "origin",
+    "t": "North America"
+   }
+  ],
+  "neg": [
+   {
+    "f": "energy",
+    "t": "The product is sold as eco-friendly but is not certified"
+   }
+  ],
+  "img": "p028_176.webp",
+  "extra": [],
+  "quote": null,
+  "tp": 27,
+  "m": {
+   "url": "www.greentoys.com",
+   "age": "+5",
+   "price": "9,99$",
+   "made": null,
+   "designer": null,
+   "profile": true,
+   "notes": []
+  }
+ },
+ {
+  "cat": "OUTDOOR",
+  "name": "DREAMBALL",
+  "h2": "DREAMBALL",
+  "desc": [
+   "<i>Dreamball</i> by <i>Unplug Design</i>, a Korean design studio based in Seoul, is a product with a strong social character that has not yet found a positive response from industry. Its aim is to give a real football to children living in developing countries or areas hit by natural disasters, who currently make balls from salvaged materials that do not play well or last. The <i>Dreamball</i> would be made from the shipping boxes containing humanitarian aid. Die-cut lines in the cardboard make it easy to pull out the strips, so the child can quickly weave a ball and start playing. The problem with this product could lie in its disposal: the places where it would be used usually lack waste disposal services, so it would end up as waste that cannot be reprocessed. It would also require redesigning the logistics of transporting and storing humanitarian aid, with assessments of space savings, cost reductions and the safety of the goods inside, which go beyond the very noble idea of giving toys to children who have none."
+  ],
+  "meta": [
+   "www.unplugdesign.com",
+   "not in production",
+   "DESIGNER | Unplug Design"
+  ],
+  "pos": [
+   {
+    "f": "life",
+    "t": "Reprocessable"
+   },
+   {
+    "f": "packaging",
+    "t": "Packaging is the product itself"
+   },
+   {
+    "f": "energy",
+    "t": "Secondary raw material"
+   },
+   {
+    "f": "energy",
+    "t": "Cardboard"
+   },
+   {
+    "f": "energy",
+    "t": "Single-material"
+   },
+   {
+    "f": "energy",
+    "t": "Obtained from packaging due for disposal"
+   },
+   {
+    "f": "flexibility",
+    "t": "The child takes an active part in making the toy"
+   },
+   {
+    "f": "education",
+    "t": "Humanitarian aid"
+   },
+   {
+    "f": "origin",
+    "t": "Piggyback distribution: the toy is the packaging of the food supplies shipped"
+   },
+   {
+    "f": "education",
+    "t": "Recycling/Reuse"
+   },
+   {
+    "f": "education",
+    "t": "Zero waste"
+   }
+  ],
+  "neg": [
+   {
+    "f": "life",
+    "t": "Waste that will never be reprocessed for lack of adequate collection systems"
+   }
+  ],
+  "img": "p028_173.webp",
+  "extra": [
+   "p027_148.webp"
+  ],
+  "quote": null,
+  "tp": 27,
+  "m": {
+   "url": "www.unplugdesign.com",
+   "age": null,
+   "price": null,
+   "made": null,
+   "designer": "Unplug Design",
+   "profile": false,
+   "notes": [
+    "not in production"
+   ]
+  }
+ },
+ {
+  "cat": "ARTS & CRAFTS",
+  "name": "PLAYMAIS",
+  "h2": "PLAYMAIS®",
+  "desc": [
+   "\"<i>Playmais ®</i> shows the idea of recycling and the principle of sustainability in a simple and fun way\". So says the German company <i>The Cornpack GmbH & Co.KG</i> on its website* (without actually specifying how). The company holds the rights to produce and sell the product and belongs to Loick Biowertstoffe. <i>Playmais®</i> is made of corn starch, water and food colouring. How easily it biodegrades is visible at a glance when the pieces are dipped in water: if the product gets too wet, whether with water or saliva, it falls apart very quickly. Still, it is better for it to biodegrade quickly than to dry out and become useless, as commonly happens with ordinary dough and plasticine. The product has no environmental certification and is exported worldwide. It is sold in multi-material packaging, mainly cardboard, containing adhesives and plastics. It comes in sizes M (100 pcs), XM (250 pcs), L (500 pcs) and XL (1000 pcs), and in various other formats, including a Disney© pocket version with tools for shaping the pieces."
+  ],
+  "meta": [
+   "www.playmais.com",
+   "+3",
+   "Playmais M size (250 pcs) €4.95",
+   "PRODUCT PROFILE | Eco-sustainable"
+  ],
+  "pos": [
+   {
+    "f": "energy",
+    "t": "Corn starch"
+   },
+   {
+    "f": "energy",
+    "t": "Water"
+   },
+   {
+    "f": "energy",
+    "t": "Food colouring"
+   },
+   {
+    "f": "flexibility",
+    "t": "Versatility"
+   },
+   {
+    "f": "flexibility",
+    "t": "The child takes an active part in making the toy"
+   },
+   {
+    "f": "life",
+    "t": "Highly biodegradable"
+   },
+   {
+    "f": "origin",
+    "t": "Made in Germany"
+   }
+  ],
+  "neg": [
+   {
+    "f": "life",
+    "t": "Deteriorates quickly"
+   },
+   {
+    "f": "energy",
+    "t": "The product is sold as eco-friendly but is not certified"
+   }
+  ],
+  "img": "p030_209.webp",
+  "extra": [],
+  "quote": "“Taking an active part in making the toy can be highly formative with regard to sustainability”",
+  "tp": 29,
+  "m": {
+   "url": "www.playmais.com",
+   "age": "+3",
+   "price": "Playmais M size (250 pcs) €4.95",
+   "made": null,
+   "designer": null,
+   "profile": true,
+   "notes": []
+  }
+ },
+ {
+  "cat": "ARTS & CRAFTS",
+  "name": "MAKEDO©",
+  "h2": "MAKEDO©",
+  "desc": [
+   "<i>Makedo©</i> confirms the idea of the toy as an instrument of play. It consists only of a tool for cutting and piercing cardboard and connectors that let the child, by salvaging materials, create an infinite number of shapes. In this way young children learn to see value in the products we throw away every day and to regard them as resources. The pieces are made of a hard-wearing material, nylon, which can be reprocessed, although few places have plants for this. To address this, <i>Makedo©</i> runs a <i>Take-Back</i> programme: a user with a broken piece to dispose of should send it back (at their own expense) to the company's Australian headquarters. What is interesting about this process is not only how hard it is for such a programme to survive, but also that production is located in China. This bouncing from country to country aside, <i>Makedo©</i> remains a highly educational toy on environmental issues. The packaging is 100% recycled paper (not certified)."
+  ],
+  "meta": [
+   "www.makedo.au",
+   "+10 | Kit for one person $25",
+   "PRODUCT PROFILE | Eco-sustainable"
+  ],
+  "pos": [
+   {
+    "f": "modularity",
+    "t": "Easily replaced connectors"
+   },
+   {
+    "f": "energy",
+    "t": "Nylon"
+   },
+   {
+    "f": "energy",
+    "t": "Salvaged materials"
+   },
+   {
+    "f": "life",
+    "t": "Becomes an integral part of the toy"
+   },
+   {
+    "f": "packaging",
+    "t": "1st Polyethylene 2nd 100% recycled paper"
+   },
+   {
+    "f": "flexibility",
+    "t": "Multiform"
+   },
+   {
+    "f": "flexibility",
+    "t": "The child takes an active part in making the toy"
+   },
+   {
+    "f": "life",
+    "t": "Longevity"
+   },
+   {
+    "f": "life",
+    "t": "Reprocessable through the company's Take-back programme"
+   },
+   {
+    "f": "education",
+    "t": "Revaluation"
+   },
+   {
+    "f": "education",
+    "t": "Waste as a resource"
+   }
+  ],
+  "neg": [
+   {
+    "f": "energy",
+    "t": "The product is sold as eco-friendly but is not certified"
+   },
+   {
+    "f": "origin",
+    "t": "Made in China for the Western market"
+   },
+   {
+    "f": "origin",
+    "t": "Material returned to Australia"
+   }
+  ],
+  "img": "p030_211.webp",
+  "extra": [
+   "p029_181.webp"
+  ],
+  "quote": "“Taking an active part in making the toy can be highly formative with regard to sustainability”",
+  "tp": 29,
+  "m": {
+   "url": "www.makedo.au",
+   "age": "+10",
+   "price": "Kit for one person $25",
+   "made": null,
+   "designer": null,
+   "profile": true,
+   "notes": []
+  }
+ },
+ {
+  "cat": "PUZZLES AND BRAIN TEASERS",
+  "name": "PRISONER OF THE TOWER",
+  "h2": "PRISONER OF THE TOWER",
+  "desc": [
+   "The product belongs to the catalogue of <i>The Green Board Games Company</i>, an English company that designs and produces board games. As a product type, the puzzle could be among the easiest to produce sustainably. The company, however, has no environmental certification for the material, and states neither the type of inks used nor the origin of the paper. The product would be easy to reprocess, but in practice this is very difficult because users tend to keep it, sometimes without ever doing it. It is also hard to exchange or resell, because pieces are easily lost."
+  ],
+  "meta": [
+   "www.greenboardgames.com",
+   "+10",
+   "8£",
+   "PRODUCT PROFILE | Eco-sustainable"
+  ],
+  "pos": [
+   {
+    "f": "energy",
+    "t": "Secondary raw material"
+   },
+   {
+    "f": "origin",
+    "t": "Made in UK"
+   },
+   {
+    "f": "packaging",
+    "t": "Secondary raw material"
+   },
+   {
+    "f": "life",
+    "t": "Long-lived"
+   },
+   {
+    "f": "life",
+    "t": "Reprocessable"
+   },
+   {
+    "f": "life",
+    "t": "Traditional"
+   }
+  ],
+  "neg": [
+   {
+    "f": "energy",
+    "t": "The product is sold as eco-friendly but is not certified"
+   },
+   {
+    "f": "energy",
+    "t": "The type of ink used is not stated"
+   }
+  ],
+  "img": "p032_239.webp",
+  "extra": [],
+  "quote": null,
+  "tp": 31,
+  "m": {
+   "url": "www.greenboardgames.com",
+   "age": "+10",
+   "price": "8£",
+   "made": null,
+   "designer": null,
+   "profile": true,
+   "notes": []
+  }
+ },
+ {
+  "cat": "PUZZLES AND BRAIN TEASERS",
+  "name": "WELCOME!",
+  "h2": "WELCOME!",
+  "desc": [
+   "Welcome! is a toy designed by Karel Vranek. Halfway between a board game and a puzzle, it is played by two players, each with a sphere. It is a game of intuition that encourages social cooperation. Both spheres are made of discs with a central hole, held together by a pin. Looking at it, the mind wanders to possible developments of the toy: thanks to its interchangeable components, the product could be modified, perhaps helped by selling extra discs separately that, swapped with the existing ones, create new game dynamics, which would also make end-of-life disposal easier. It has the potential to become a traditional toy that every family must have."
+  ],
+  "meta": [
+   "+8",
+   "Prototype",
+   "DESIGNER | Karel Vranek"
+  ],
+  "pos": [
+   {
+    "f": "modularity",
+    "t": "Easy to take apart to change/replace components if needed"
+   },
+   {
+    "f": "education",
+    "t": "Social cooperation"
+   },
+   {
+    "f": "life",
+    "t": "Longevity"
+   },
+   {
+    "f": "life",
+    "t": "Heirloom potential"
+   },
+   {
+    "f": "life",
+    "t": "Exchange/Gift"
+   },
+   {
+    "f": "life",
+    "t": "Resalable"
+   }
+  ],
+  "neg": [],
+  "img": "p032_237.webp",
+  "extra": [],
+  "quote": null,
+  "tp": 31,
+  "m": {
+   "url": null,
+   "age": "+8",
+   "price": null,
+   "made": null,
+   "designer": "Karel Vranek",
+   "profile": false,
+   "notes": [
+    "Prototype"
+   ]
+  }
+ },
+ {
+  "cat": "CATAPULTS AND FLYING TOYS",
+  "name": "DELTA SPECTRUM",
+  "h2": "DELTA SPECTRUM",
+  "desc": [
+   "This toy belongs to the catalogue of the Italian company Alivola, which has been the “leader in Italy since 1981 in the production and distribution of kites, juggling equipment and wind toys”. The company states that for the past 6 years it has produced only part of its catalogue, mainly single-line kites and small related components such as tails. <i>Delta Spectrum </i>is part of this small production range. The product is very easy to disassemble, and some components could be replaced (they are not sold), but it suffers from the fragility inherent in this type of product. There are also no collection and recycling systems for polyester fabrics, so although the material is reprocessable, it will not actually be reprocessed. This is made worse by the lack of adequate information on disposal, and the product is often kept even when broken. Wind toys are nevertheless an excellent educational tool: they show how renewable natural resources can be highly useful for our purposes."
+  ],
+  "meta": [
+   "+6 | 9,48€",
+   "www.alivola2.it"
+  ],
+  "pos": [
+   {
+    "f": "energy",
+    "t": "Polyester"
+   },
+   {
+    "f": "energy",
+    "t": "Wind is the essential energy that makes it work"
+   },
+   {
+    "f": "modularity",
+    "t": "Can be disassembled"
+   },
+   {
+    "f": "modularity",
+    "t": "Replaceable parts"
+   },
+   {
+    "f": "education",
+    "t": "Use of alternative natural resources"
+   },
+   {
+    "f": "origin",
+    "t": "Made in Italy"
+   },
+   {
+    "f": "life",
+    "t": "Reprocessing"
+   },
+   {
+    "f": "life",
+    "t": "Exchange/Gift"
+   }
+  ],
+  "neg": [
+   {
+    "f": "life",
+    "t": "Fragility"
+   },
+   {
+    "f": "life",
+    "t": "Although reprocessable, there are no collection systems"
+   }
+  ],
+  "img": "p034_273.webp",
+  "extra": [],
+  "quote": null,
+  "tp": 33,
+  "m": {
+   "url": "www.alivola2.it",
+   "age": "+6",
+   "price": "9,48€",
+   "made": null,
+   "designer": null,
+   "profile": false,
+   "notes": []
+  }
+ },
+ {
+  "cat": "CATAPULTS AND FLYING TOYS",
+  "name": "ECO-YOYO",
+  "h2": "ECO-YOYO",
+  "desc": [
+   "It belongs to a long line of products (not only from this company) whose primary resource is rubber trees that no longer produce sap. The sap is used to make latex; once a tree reaches the end of its productive life, it is felled and another is planted. ImagiPLAY™ manufactures in China with wood from across South-East Asia. As for the toy itself, it is a long-lived product through which the child learns the importance of looking after and caring for things, thanks to the replaceable weak component, the string. This feature is not specific to the product analysed here, but common to yo-yos and similar toys in general (diabolos, bolas and other juggling items)."
+  ],
+  "meta": [
+   "+6 | 6,99 $",
+   "www.imagiplay.com",
+   "PRODUCT PROFILE | Eco-sustainable"
+  ],
+  "pos": [
+   {
+    "f": "energy",
+    "t": "Wood from spent rubber trees 1:1 replanting"
+   },
+   {
+    "f": "modularity",
+    "t": "The weakest component, once broken, can easily be replaced"
+   },
+   {
+    "f": "life",
+    "t": "Traditional"
+   },
+   {
+    "f": "life",
+    "t": "Exchange/Gift"
+   },
+   {
+    "f": "education",
+    "t": "Conservation"
+   }
+  ],
+  "neg": [
+   {
+    "f": "energy",
+    "t": "The product is sold as eco-friendly but is not certified"
+   },
+   {
+    "f": "life",
+    "t": "Collection and reprocessing hard for the user to access"
+   },
+   {
+    "f": "origin",
+    "t": "Made in China for the Western market with South-East Asian wood"
+   }
+  ],
+  "img": "p034_270.webp",
+  "extra": [],
+  "quote": null,
+  "tp": 33,
+  "m": {
+   "url": "www.imagiplay.com",
+   "age": "+6",
+   "price": "6,99 $",
+   "made": null,
+   "designer": null,
+   "profile": true,
+   "notes": []
+  }
+ },
+ {
+  "cat": "CYCLES & RIDE-ONS",
+  "name": "GROW-UP",
+  "h2": "GROW UP",
+  "desc": [
+   "Designed by the Milan studio <i>MishiDesign</i>, <i>Grow-up</i> is at the cutting edge of extending a toy's life. Through careful design of its components, the studio has created a product that, as the child grows older, covers several types of toys and the different needs that boys and girls have as they grow. The toy can be taken apart and reassembled into its three designed forms (tricycle, pushchair and trolley). <i>Grow-up </i>is also sold in various colours and shipped disassembled, to keep assembly, transport and storage costs down."
+  ],
+  "meta": [
+   "www.mishidesign.net",
+   "+9 months | €99",
+   "PRODUCT PROFILE | Eco-sustainable"
+  ],
+  "pos": [
+   {
+    "f": "flexibility",
+    "t": "Transforms into different toys as the child grows"
+   },
+   {
+    "f": "modularity",
+    "t": "Ease of disassembly"
+   },
+   {
+    "f": "modularity",
+    "t": "Replaceable parts"
+   },
+   {
+    "f": "life",
+    "t": "Longevity"
+   },
+   {
+    "f": "life",
+    "t": "Exchange/Gift"
+   },
+   {
+    "f": "packaging",
+    "t": "Reduced The object is shipped fully disassembled"
+   },
+   {
+    "f": "origin",
+    "t": "Distributed disassembled to optimise costs and distribution."
+   }
+  ],
+  "neg": [
+   {
+    "f": "energy",
+    "t": "The product is sold as eco-friendly but is not certified"
+   },
+   {
+    "f": "life",
+    "t": "Collection and reprocessing hard for the user to access"
+   }
+  ],
+  "img": "p036_310.webp",
+  "extra": [],
+  "quote": null,
+  "tp": 35,
+  "m": {
+   "url": "www.mishidesign.net",
+   "age": "+9 months",
+   "price": "€99",
+   "made": null,
+   "designer": null,
+   "profile": true,
+   "notes": []
+  }
+ },
+ {
+  "cat": "CYCLES & RIDE-ONS",
+  "name": "WALKING ELEPHANT",
+  "h2": "WALKING ELEPHANT",
+  "desc": [
+   "This now famous ride-on, discussed on every blog and magazine, is in the catalogue of the Thai company <i>PlanToys®</i>. The company pioneered the use of spent rubber trees in the production of wooden toys. It claims an eco-sustainable profile, and although many of its efforts in manufacturing are admirable, such as the use of the wood described above and soy-based adhesives, it does not tackle packaging design with the same conviction. Indeed, some of the products distributed by <i>PlanToys®</i> not only fail to respect the principle of reducing packaging but even add details such as wooden parts covering plastic packaging. The product is nevertheless very interesting, especially in how it works: Walking Elephant is not pushed but moves as the child rocks. Its price is appropriate to the type of toy and its lifespan. Although its components cannot be replaced, it is highly durable. This could become a classic among ride-on toys."
+  ],
+  "meta": [
+   "www.plantoysusa.com",
+   "+3 | 200$",
+   "PRODUCT PROFILE | Eco-sustainable"
+  ],
+  "pos": [
+   {
+    "f": "energy",
+    "t": "Wood from spent rubber trees 1:1 replanting Soy-based adhesives"
+   },
+   {
+    "f": "life",
+    "t": "Longevity"
+   },
+   {
+    "f": "life",
+    "t": "Exchange/Gift"
+   }
+  ],
+  "neg": [
+   {
+    "f": "energy",
+    "t": "The product is sold as eco-friendly but is not certified"
+   },
+   {
+    "f": "origin",
+    "t": "Made in Thailand for the Western market with South-East Asian wood"
+   },
+   {
+    "f": "life",
+    "t": "Collection and reprocessing hard for the user to access"
+   }
+  ],
+  "img": "p036_308.webp",
+  "extra": [
+   "p035_277.webp"
+  ],
+  "quote": null,
+  "tp": 35,
+  "m": {
+   "url": "www.plantoysusa.com",
+   "age": "+3",
+   "price": "200$",
+   "made": null,
+   "designer": null,
+   "profile": true,
+   "notes": []
+  }
+ },
+ {
+  "cat": "PRETEND PLAY",
+  "name": "ARCHI-TÉLÉVISION",
+  "h2": "ARCHI-TÉLÉVISION",
+  "desc": [
+   "<i>Cartonchic</i> is the name of the young French company that produces <i>Archi-télévision</i> and many other cardboard toys. “Toys now have a short life, which is why they must be <i>ecological and recyclable”</i>, the company states on its website. This product is aimed at pretend play: one side of the cardboard is printed with a television and the other with a kitchen, so when the child tires of being a TV presenter, they can turn the toy round and play at imitating their parents in the kitchen. The paper is <i>FSC</i> and <i>PEFC</i> certified. The toy itself has a short life, but this goes hand in hand with how easy it is to recycle."
+  ],
+  "meta": [
+   "http://www.cartonchic.fr",
+   "+5 | 32€",
+   "DESIGNER | Clara Courtaigne",
+   "PRODUCT PROFILE | Eco-sustainable"
+  ],
+  "pos": [
+   {
+    "f": "life",
+    "t": "Short life matched by ease of recycling"
+   },
+   {
+    "f": "life",
+    "t": "Reprocessable"
+   },
+   {
+    "f": "energy",
+    "t": "FSC and PEFC paper"
+   },
+   {
+    "f": "energy",
+    "t": "Single material"
+   },
+   {
+    "f": "flexibility",
+    "t": "Several ways to play in one"
+   },
+   {
+    "f": "origin",
+    "t": "Made in France"
+   }
+  ],
+  "neg": [],
+  "img": "p038_339.webp",
+  "extra": [],
+  "quote": null,
+  "tp": 37,
+  "m": {
+   "url": "http://www.cartonchic.fr",
+   "age": "+5",
+   "price": "32€",
+   "made": null,
+   "designer": "Clara Courtaigne",
+   "profile": true,
+   "notes": []
+  }
+ },
+ {
+  "cat": "PRETEND PLAY",
+  "name": "CARDBOARD TREEHOUSE",
+  "h2": "CARDBOARD TREEHOUSE",
+  "desc": [
+   "If we wanted to discuss interaction with the product and open-endedness as both an educational and a sustainable value, this product would undoubtedly be the reference. Calafant© is a German company born somewhat by chance. Boris Schimanski, a well-known German cardboard artist, is said to have built a simple cardboard castle for his son and given him some paints. The makeshift structure apparently held more than he had imagined, and the child would not leave that fantastic play tool. From there came the idea of setting up a business making simple cardboard toys, whose core philosophy is interaction that transforms the product into something closer to the child, and the chance for the child to express themselves as fully as possible. The material is entirely recycled, and this product too has no eco-sustainability certification. Cardboard treehouse is made entirely in Germany and sold as flat sheets, which brings advantages for shipping, company storage and keeping it at home."
+  ],
+  "meta": [
+   "www.calafant.de",
+   "+3 | 24,99$",
+   "PRODUCT PROFILE | Eco-sustainable"
+  ],
+  "pos": [
+   {
+    "f": "life",
+    "t": "Short life matched by ease of recycling"
+   },
+   {
+    "f": "life",
+    "t": "Reprocessable"
+   },
+   {
+    "f": "flexibility",
+    "t": "Decoratable"
+   },
+   {
+    "f": "energy",
+    "t": "Secondary raw material"
+   },
+   {
+    "f": "energy",
+    "t": "Single material"
+   },
+   {
+    "f": "origin",
+    "t": "Made in Germany"
+   }
+  ],
+  "neg": [
+   {
+    "f": "energy",
+    "t": "The product is sold as eco-friendly but is not certified"
+   }
+  ],
+  "img": "p038_336.webp",
+  "extra": [],
+  "quote": null,
+  "tp": 37,
+  "m": {
+   "url": "www.calafant.de",
+   "age": "+3",
+   "price": "24,99$",
+   "made": null,
+   "designer": null,
+   "profile": true,
+   "notes": []
+  }
+ },
+ {
+  "cat": "EDUCATIONAL",
+  "name": "WINDMILL GENERATOR",
+  "h2": "WINDMILL GENERATOR",
+  "desc": [
+   "<i>4M Industrial Development Ltd.</i> is a Chinese manufacturer of educational and creative toys. In particular, its GreenScience science series includes <i>Windmill Generator</i>, together with other products that use salvaged materials as an energy source and to build the game. To work, these toys need salvaged products (such as plastic bottles and cans). Although it contributes to education on sustainability issues, the product is very hard to reprocess. It is very unlikely that these products, with their minimal electrical components, will be disposed of properly, especially as collection systems do not meet users' needs."
+  ],
+  "meta": [
+   "www.4m-ind.com",
+   "+8 | 9,56 £",
+   "PRODUCT PROFILE | Eco-sustainable"
+  ],
+  "pos": [
+   {
+    "f": "life",
+    "t": "Exchange/Gift"
+   },
+   {
+    "f": "energy",
+    "t": "Polyethylene"
+   },
+   {
+    "f": "education",
+    "t": "Recycling/Reuse"
+   },
+   {
+    "f": "education",
+    "t": "Zero waste"
+   },
+   {
+    "f": "education",
+    "t": "Use of alternative energy"
+   },
+   {
+    "f": "modularity",
+    "t": "Modularity"
+   },
+   {
+    "f": "flexibility",
+    "t": "Can be assembled with other products and salvaged objects"
+   }
+  ],
+  "neg": [
+   {
+    "f": "energy",
+    "t": "The product is sold as eco-friendly but is not certified"
+   },
+   {
+    "f": "life",
+    "t": "Hard to reprocess"
+   },
+   {
+    "f": "origin",
+    "t": "Made in China for the Western market"
+   }
+  ],
+  "img": "p040_373.webp",
+  "extra": [],
+  "quote": null,
+  "tp": 39,
+  "m": {
+   "url": "www.4m-ind.com",
+   "age": "+8",
+   "price": "9,56 £",
+   "made": null,
+   "designer": null,
+   "profile": true,
+   "notes": []
+  }
+ },
+ {
+  "cat": "EDUCATIONAL",
+  "name": "TUBÒ PITAGORICO",
+  "h2": "TUBÒ PITAGORICO",
+  "desc": [
+   "It is a product of the long-established Italian company <i>Quercetti & Co. S.p.a.©.</i> This educational toy teaches children over 6 their times tables and division. It consists of two tubes that slide one inside the other: one in polyethylene and the other, like the two side knobs fitted onto it, in polypropylene. The object is very easy to disassemble and its material is easily reprocessed. <i>Quercetti & Co. S.p.a. ©</i> also manufactures entirely in Italy and exports worldwide. However, the packaging was not designed with efficient distribution in mind: it clearly aims at showing off the product, but just as clearly ignores saving material and optimising space."
+  ],
+  "meta": [
+   "www.quercetti.it",
+   "+5 | 15€"
+  ],
+  "pos": [
+   {
+    "f": "life",
+    "t": "Reprocessable"
+   },
+   {
+    "f": "life",
+    "t": "Exchange/Gift"
+   },
+   {
+    "f": "energy",
+    "t": "Polyethylene"
+   },
+   {
+    "f": "energy",
+    "t": "Polypropylene"
+   },
+   {
+    "f": "origin",
+    "t": "Made in Italy"
+   },
+   {
+    "f": "modularity",
+    "t": "Highly disassemblable"
+   }
+  ],
+  "neg": [
+   {
+    "f": "packaging",
+    "t": "Distribution is poorly optimised because of unsuitable packaging"
+   },
+   {
+    "f": "packaging",
+    "t": "Excessive packaging"
+   }
+  ],
+  "img": "p040_375.webp",
+  "extra": [
+   "p039_343.webp"
+  ],
+  "quote": null,
+  "tp": 39,
+  "m": {
+   "url": "www.quercetti.it",
+   "age": "+5",
+   "price": "15€",
+   "made": null,
+   "designer": null,
+   "profile": false,
+   "notes": []
+  }
+ },
+ {
+  "cat": "PLUSH TOYS AND DOLLS",
+  "name": "EFLANT",
+  "h2": "EFLANT",
+  "desc": [
+   "In 2009 the US company <i>Dreaming Lion LLC ©</i> released a series of plush toys called <i>Aminals™</i> (the swapped consonants are deliberate), promoted as “Based on children's imagination”, and their unusual shapes seem to bear this out. The plush toys are 100% organic cotton, meaning that the crops are not GMO, the soil undergoes crop rotation and no pesticides are used (cotton growing is the most pesticide-dependent farming activity)*. Confirming this, the product is <i>SKAL</i> and <i>GOTS*</i> certified. It is made in the United States, and the company suggests recycling when it is time to dispose of it, but it can also be composted by following simple instructions on the website."
+  ],
+  "meta": [
+   "www.aminaldolls.com",
+   "+9",
+   "24,99$",
+   "PRODUCT PROFILE | Eco-sustainable"
+  ],
+  "pos": [
+   {
+    "f": "life",
+    "t": "Compostable"
+   },
+   {
+    "f": "life",
+    "t": "Reprocessable"
+   },
+   {
+    "f": "life",
+    "t": "Exchange/Gift"
+   },
+   {
+    "f": "energy",
+    "t": "100% organic cotton"
+   },
+   {
+    "f": "energy",
+    "t": "Vegetable dyes"
+   },
+   {
+    "f": "energy",
+    "t": "SKAL and GOTS certification"
+   },
+   {
+    "f": "origin",
+    "t": "Made in USA"
+   }
+  ],
+  "neg": [],
+  "img": "p042_407.webp",
+  "extra": [
+   "p041_381.webp"
+  ],
+  "quote": null,
+  "tp": 41,
+  "m": {
+   "url": "www.aminaldolls.com",
+   "age": "+9",
+   "price": "24,99$",
+   "made": null,
+   "designer": null,
+   "profile": true,
+   "notes": []
+  }
+ },
+ {
+  "cat": "PLUSH TOYS AND DOLLS",
+  "name": "PEAT",
+  "h2": "PEAT",
+  "desc": [
+   "This April, on the day the world now knows as Earth Day, the <i>Greenzys©</i> line, designed by product designer Lisa Keyser, was launched in New York, and<i> Peat</i> is part of it. The series, made up of seven other soft green animal-shaped toys, is the tip of a large marketing strategy that mainly involves children's books. By creating an imaginary world of green creatures who champion nature, children are supposed to learn equally green behaviour. When buying the product, the child receives a certificate saying that the company has planted a tree as a result of the purchase. Setting aside the fact that this is waste at source, this kind of strategy could lead the child to think that consumption and nature are directly proportional (my consumption benefits the environment). Beyond how questionable such a strategy is with regard to environmental issues, it is important to note that teaching mechanisms of this kind, that is, creating imaginary worlds associated with the toy, could be used widely and very effectively for children's eco-education. Finally, the toy is made in China by <i>Kids Preferred™</i>, a company specialising in stuffed toys. The materials are soy-fibre fabrics; worldwide distribution is planned, but at present it is available only at the <i>FAO Schwarz store </i>in New York City."
+  ],
+  "meta": [
+   "www.greenzys.com",
+   "+3",
+   "29.99$",
+   "DESIGNER | LISA KEYSER",
+   "PRODUCT PROFILE | Eco-sustainable",
+   "Creating imaginary worlds | linked to sustainability"
+  ],
+  "pos": [
+   {
+    "f": "life",
+    "t": "Reprocessable"
+   },
+   {
+    "f": "life",
+    "t": "Exchange/Gift"
+   },
+   {
+    "f": "packaging",
+    "t": "Recycled paper"
+   },
+   {
+    "f": "energy",
+    "t": "Soy-fibre fabrics and stuffing"
+   },
+   {
+    "f": "education",
+    "t": "Creating imaginary worlds linked to sustainability"
+   }
+  ],
+  "neg": [
+   {
+    "f": "origin",
+    "t": "Made in China, distributed worldwide"
+   },
+   {
+    "f": "education",
+    "t": "Connections “The more I consume, the more I respect nature”"
+   }
+  ],
+  "img": "p042_409.webp",
+  "extra": [
+   "p041_380.webp"
+  ],
+  "quote": null,
+  "tp": 41,
+  "m": {
+   "url": "www.greenzys.com",
+   "age": "+3",
+   "price": "29.99$",
+   "made": null,
+   "designer": "LISA KEYSER",
+   "profile": true,
+   "notes": []
+  }
+ },
+ {
+  "cat": "ACTION FIGURE",
+  "name": "CUBEBOT",
+  "h2": "CUBEBOT",
+  "desc": [
+   "<i>Areaware</i> is a New York manufacturer that works closely with designers. <i>Cubebot </i>is the result of one of these fruitful collaborations. The project was created by designer David Weeks (also from New York), inspired by the Japanese Shinto kumi-ki puzzle, and it bridges the robot (modernity) and the traditional Eastern toy. Rhetoric aside, it is a long-lived product made with growing environmental needs in mind. The material is cherry wood from managed plantations, <i>FSC</i> certified. Interestingly, although its toys meet many environmental sustainability requirements, the company does not make this a selling point. Thanks to its joints, <i>Cubebot</i> can take on a great many positions, but above all it can be folded into a cube occupying 6.35 cm² (2.5 inch²), which means less space and better use of it during storage and distribution."
+  ],
+  "meta": [
+   "www.areaware.com",
+   "+4 months",
+   "25$",
+   "Designer | David Weeks"
+  ],
+  "pos": [
+   {
+    "f": "packaging",
+    "t": "Folds into a cube for easier storage"
+   },
+   {
+    "f": "energy",
+    "t": "FSC cherry wood"
+   },
+   {
+    "f": "energy",
+    "t": "Elastic bands"
+   },
+   {
+    "f": "life",
+    "t": "Longevity"
+   },
+   {
+    "f": "life",
+    "t": "Exchange/Gift"
+   },
+   {
+    "f": "origin",
+    "t": "Made in USA"
+   },
+   {
+    "f": "origin",
+    "t": "New York"
+   }
+  ],
+  "neg": [
+   {
+    "f": "life",
+    "t": "Collection and reprocessing hard for the user to access"
+   }
+  ],
+  "img": "p044_437.webp",
+  "extra": [],
+  "quote": null,
+  "tp": 43,
+  "m": {
+   "url": "www.areaware.com",
+   "age": "+4 months",
+   "price": "25$",
+   "made": null,
+   "designer": "David Weeks",
+   "profile": false,
+   "notes": []
+  }
+ },
+ {
+  "cat": "ACTION FIGURE",
+  "name": "GARY",
+  "h2": "GARY",
+  "desc": [
+   "It is designed and produced by the Swedish company <i>Our Children's Gorilla </i> following production practices dictated by certifications, at least as regards materials. It has a strongly traditional character, mainly due to its handcrafted look, the type of materials used and the fact that the product receives no particular surface treatment apart from a beeswax finish. It is a remarkably long-lived and durable toy; it is easy to imagine how, thanks to the emotional bond that forms, the child will keep a product like this for a long time, first as a toy and later as a memento of childhood. The company states on its website: ”Our efforts are directed at producing <i>timeless toys”</i>. The cost of <i>Gary,</i> however, is very high compared with competitors, which makes it a product for the few who have the means or the sensitivity to buy such a product."
+  ],
+  "meta": [
+   "www.ourchildrensgorrilla.com",
+   "+4",
+   "75£",
+   "PRODUCT PROFILE | Eco-sustainable",
+   "Products can | have an emotional life"
+  ],
+  "pos": [
+   {
+    "f": "energy",
+    "t": "FSC-certified oak and pine wood"
+   },
+   {
+    "f": "energy",
+    "t": "Beeswax"
+   },
+   {
+    "f": "energy",
+    "t": "Hemp"
+   },
+   {
+    "f": "origin",
+    "t": "Made in Sweden"
+   },
+   {
+    "f": "life",
+    "t": "Long-lived"
+   },
+   {
+    "f": "life",
+    "t": "Exchange/Gift"
+   },
+   {
+    "f": "education",
+    "t": "Products can have an emotional life"
+   }
+  ],
+  "neg": [
+   {
+    "f": "life",
+    "t": "Collection and reprocessing hard for the user to access"
+   }
+  ],
+  "img": "p044_439.webp",
+  "extra": [],
+  "quote": null,
+  "tp": 43,
+  "m": {
+   "url": "www.ourchildrensgorrilla.com",
+   "age": "+4",
+   "price": "75£",
+   "made": null,
+   "designer": null,
+   "profile": true,
+   "notes": []
+  }
+ },
+ {
+  "cat": "MUSICAL",
+  "name": "PEEK-A-BOO",
+  "h2": "PEEK-A-BOO",
+  "desc": [
+   "It belongs to <i>Sugarbooger™</i>, a label owned by the Californian brand <i>Ore Originals Inc.©</i>. The company, based in Long Beach, has been making children's products for twenty years. Its catalogue includes items in both (recycled) plastic and wood. <i>Peek-a-boo</i> is a rattle made of European beech (which also grows in North America), an unusual choice for a toy given the material's instability and the fact that we are more used to seeing it associated with winemaking than with children's products. The wood is painted with water-based paints (which does not mean they are eco-sustainable) and protected with beeswax. Everything is threaded on a cord. Although the product does not provide for it, this type of assembly could give users plenty of room to customise it by adding or removing discs. It would be interesting to see single discs sold in shops, so users could choose the ones they like. The product is fairly expensive, and being able to choose how many pieces to buy would not only be a sustainable choice (because I buy as many as I need) but could also benefit the company through savings in production time and better storage and distribution."
+  ],
+  "meta": [
+   "www.oreoriginals.com",
+   "0–6 months",
+   "17$"
+  ],
+  "pos": [
+   {
+    "f": "energy",
+    "t": "Beech wood"
+   },
+   {
+    "f": "energy",
+    "t": "Beeswax"
+   },
+   {
+    "f": "energy",
+    "t": "Surface treatment"
+   },
+   {
+    "f": "origin",
+    "t": "Made in USA"
+   },
+   {
+    "f": "origin",
+    "t": "California"
+   },
+   {
+    "f": "life",
+    "t": "Exchange/Gift"
+   },
+   {
+    "f": "modularity",
+    "t": "Can be disassembled"
+   }
+  ],
+  "neg": [
+   {
+    "f": "life",
+    "t": "Collection and reprocessing hard for the user to access"
+   }
+  ],
+  "img": "p046_474.webp",
+  "extra": [],
+  "quote": null,
+  "tp": 45,
+  "m": {
+   "url": "www.oreoriginals.com",
+   "age": "0–6 months",
+   "price": "17$",
+   "made": null,
+   "designer": null,
+   "profile": false,
+   "notes": []
+  }
+ },
+ {
+  "cat": "MUSICAL",
+  "name": "ECO MIC",
+  "h2": "ECOMIC",
+  "desc": [
+   "Made by the English company <i>Ecotronic™</i>, with production in China, <i>Ecomic</i> is a microphone that amplifies the voice and plays music, all powered by a dynamo. The toy has a lever that, when turned, charges the energy it needs to work. Doing away with batteries is the big advantage of this product, both for parents, who no longer have to buy them, and for the landfills where they usually end up. The packaging is made of recycled paper, and the graphics are printed on a separate sheet that holds the two halves of the shell together. The product raises several disposal problems. Although electronic products are generally hard to dispose of, the lack of effective services (especially collection) does not help. Companies should make disassembly easy and effective within the limits of child safety. The company does not state the types of plastic, which makes separation for recycling difficult; since this product does not have a particularly long life, it should at least meet requirements of this kind, so that further waste that is theoretically reprocessable does not end up in landfill."
+  ],
+  "meta": [
+   "www.russimco.com",
+   "+5 years",
+   "9,20£"
+  ],
+  "pos": [
+   {
+    "f": "life",
+    "t": "Exchange/Gift"
+   },
+   {
+    "f": "packaging",
+    "t": "Recycled"
+   },
+   {
+    "f": "packaging",
+    "t": "The product is described on a paper band that holds together the two unprinted halves"
+   },
+   {
+    "f": "energy",
+    "t": "Dynamo powered"
+   }
+  ],
+  "neg": [
+   {
+    "f": "life",
+    "t": "Collection and reprocessing hard for the user to access"
+   },
+   {
+    "f": "modularity",
+    "t": "Hard to disassemble"
+   },
+   {
+    "f": "origin",
+    "t": "Made in China, distributed worldwide"
+   },
+   {
+    "f": "energy",
+    "t": "The product is sold as eco-friendly but is not certified"
+   },
+   {
+    "f": "energy",
+    "t": "The type of plastic is not stated"
+   }
+  ],
+  "img": "p046_477.webp",
+  "extra": [
+   "p045_444.webp"
+  ],
+  "quote": null,
+  "tp": 45,
+  "m": {
+   "url": "www.russimco.com",
+   "age": "+5 years",
+   "price": "9,20£",
+   "made": null,
+   "designer": null,
+   "profile": false,
+   "notes": []
+  }
+ },
+ {
+  "cat": "VEHICLES",
+  "name": "DINO ADVENTURE RIG",
+  "h2": "DINO ADVENTURE RIG",
+  "desc": [
+   "<i>Dino Adventure Rig</i> is a toy produced by <i>SprigToys™</i>, a company founded by two designers. While design takes place in Colorado (USA), the products are made in Canada, close to the sources of the materials they use. By combining recycled plastics and sawdust, <i>SprigToys™</i> has created a composite material called <i>SprigWood™</i>, from which the whole product line is made. The initiative is very interesting, but it is not very clear how disposal is supposed to work. The vehicles have a dynamo system (so no batteries) that lets the toy be powered by the child's interaction. All the company's products are interchangeable. The packaging is made of recycled material, without adhesives or plastics."
+  ],
+  "meta": [
+   "www.sprigtoys.com",
+   "+3",
+   "24,99$"
+  ],
+  "pos": [
+   {
+    "f": "energy",
+    "t": "Secondary raw material from plastic and wood: Sprigwood™"
+   },
+   {
+    "f": "energy",
+    "t": "The vehicles are powered by a dynamo driven by the child's strength"
+   },
+   {
+    "f": "modularity",
+    "t": "Components easy to disassemble"
+   },
+   {
+    "f": "origin",
+    "t": "Made in Canada, near the areas the material comes from"
+   },
+   {
+    "f": "packaging",
+    "t": "Single-material"
+   },
+   {
+    "f": "packaging",
+    "t": "Recycled paper"
+   },
+   {
+    "f": "life",
+    "t": "Longevity"
+   },
+   {
+    "f": "life",
+    "t": "Exchange/Gift"
+   }
+  ],
+  "neg": [
+   {
+    "f": "life",
+    "t": "Disposal route not clear"
+   }
+  ],
+  "img": "p048_513.webp",
+  "extra": [],
+  "quote": null,
+  "tp": 47,
+  "m": {
+   "url": "www.sprigtoys.com",
+   "age": "+3",
+   "price": "24,99$",
+   "made": null,
+   "designer": null,
+   "profile": false,
+   "notes": []
+  }
+ },
+ {
+  "cat": "VEHICLES",
+  "name": "H2GO",
+  "h2": "H2GO",
+  "desc": [
+   "This vehicle is a remote-controlled toy made in China by <i>Horizon Fuel Cell Technology</i>, a research company in the field of renewable energy. What at first glance might look like a wonderful eco-sustainable toy turns out, on closer inspection, to be a big flop. <i>H2GO</i> runs on hydrogen. A small solar panel mounted on a separate device transfers energy to a container (also separate) holding water, from which the hydrogen is obtained; this is then transferred into the vehicle to power it. Counting the remote control, three different devices are needed to operate a toy that could actually fulfil its play function just by being pushed by hand. Moreover, a product like this is hard to take apart and recycle. This is a product the market does not need, one that does not help children understand sustainability issues, at a price that in any case exceeds what is reasonable for a product of this kind."
+  ],
+  "meta": [
+   "www.horizonfuelcell.com",
+   "+9",
+   "150$",
+   "designer | prof. Luigi Colani"
+  ],
+  "pos": [
+   {
+    "f": "energy",
+    "t": "Hydrogen powered"
+   },
+   {
+    "f": "education",
+    "t": "Use of alternative energy"
+   }
+  ],
+  "neg": [
+   {
+    "f": "life",
+    "t": "Complex to dispose of because of the various materials involved"
+   },
+   {
+    "f": "life",
+    "t": "Exchange and gifting are discouraged by the monetary value of the product"
+   },
+   {
+    "f": "modularity",
+    "t": "Hard to disassemble"
+   },
+   {
+    "f": "energy",
+    "t": "Many materials involved, hard to identify"
+   },
+   {
+    "f": "energy",
+    "t": "No environmental certification"
+   },
+   {
+    "f": "origin",
+    "t": "Made in China, distributed worldwide"
+   }
+  ],
+  "img": "p048_510.webp",
+  "extra": [],
+  "quote": null,
+  "tp": 47,
+  "m": {
+   "url": "www.horizonfuelcell.com",
+   "age": "+9",
+   "price": "150$",
+   "made": null,
+   "designer": "prof. Luigi Colani",
+   "profile": false,
+   "notes": []
+  }
+ }
+]

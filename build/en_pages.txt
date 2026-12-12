@@ -1,0 +1,1856 @@
+
+## p4
+L12@77,730: Supervisor
+L13@77,744: Paolo Tamborrini
+L12@77,774: Student
+L13@77,789: Francesco Donati
+L25@85,133: THE ECO-SUSTAINABILITY OF TOYS
+H3@171,170: META-DESIGN ANALYSIS AND ASSESSMENT
+L12@177,99: Bachelor's thesis in Industrial Design
+L12@261,113: POLITECNICO DI TORINO
+
+## p6
+P@491,267: To Raphaella and Luca
+
+## p8
+H2@293,812: 10
+H2@137,362: INTRODUCTION
+P@137,385: This analysis addresses the production and life of industrially manufactured toys in relation to environmental sustainability, taking for granted that what we design will have to be supported by a change in the current industrial model.
+
+## p10
+H1@150,538: THE TOY
+
+## p12
+H2@293,812: 14
+P@36,221: The toy is an instrument for the sensory, physical-motor, intellectual and social development of human beings. It is a medium through which people can express their affection for children, or a wish to socialise with other people. Above all, it is an instrument for play: it lets us measure ourselves against our own abilities and against the world, and it teaches us habits and values that will form the basis of adult life.
+P@36,356: As a first classification, we could say that there are two types of toys: self-made toys, that is, those that a child or an adult builds in response to a need for play, and manufactured toys. The latter are characterised by a process of conception and production that involves the collaboration of various specialists, who bring the toy from its conceptual birth into the hands of the user. Within this process we can easily identify two players: the craftsman and industry. Both aim to produce and sell a product with certain play and safety characteristics. From these two macro-categories we can define a third sub-classification: toys that, although industrially produced, still have the open-ended character typical of self-made toys, so that the user transforms them. A peculiar feature of the industrially produced toy is the coexistence of three realities: the first concerns toys produced according to a concept of durability, which we will call long-lived; the second is the category of seasonal toys, which lose their meaning quickly and are usually born of fashion; and the third is the world of small objects, which we will call ephemeral, bought for our children at newsstands, market stalls, etc.
+H1@36,62: THE TOY
+Q@36,118: “..if play is the work of children, then toys are the tools that help them carry out their activity; an appropriate tool can help them do a good job.”*1
+H2@36,197: WHAT IS IT?
+H2@36,333: CLASSIFICATION
+L8@402,690: *1 | “Which toy for which child. A | consumer’s guide for selecting | suitable toys” pub. 285-286 CPSC | Washington D.C. 20207
+L5@533,749: *2
+L8@416,758: By self-made we mean toys | that become toys through | the manipulation of raw | materials and salvaged | products
+
+## p13
+H2@293,812: 15
+L10@352,642: MANUFACTURED
+L10@175,641: SELF-MADE*2
+L10@205,114: PLAY
+L10@378,114: SOCIALISING
+L10@286,129: AFFECTION
+L10@384,191: EDUCATION
+L10@181,191: DEVELOPMENT
+H3@259,586: CAN BE
+H3@232,216: IS AN INSTRUMENT FOR
+L10@302,690: INDUSTRIAL
+L10@306,785: SEASONAL
+L10@215,744: LONG-LIVED
+L10@413,744: EPHEMERAL
+L8@412,691: Craft
+
+## p15
+H2@293,812: 17
+P@57,267: The reasons that can lead users to make their own play tools are varied and depend on the cultural context in which the child grows up. We can nevertheless identify four main ones:
+P@57,325: play-related | affective (parents who make the toy for/with the child) | social (reaching a shared play goal – the tree house) | instructive (schools and parents conveying certain values) | cost (particularly in countries with weak economies)
+P@57,433: The resources are essentially tied to the world of objects around the child and to the child's building skills; on the other hand, when parents or the school take charge of making the toy, the technologies used increase, sometimes at the expense of the child's enjoyment. We distinguish three kinds of resources:
+P@57,519: old toys | salvaged materials | industrial materials (glue, scissors, tape, etc.)
+P@57,599: A strong emotional bond forms between the child and the object, turning the latter almost into a fetish (I still remember how hard it was emotionally to pull down the rickety tree houses I built as a child [author's note]). Reuse therefore becomes the founding characteristic, and probably also the lesson, behind self-production, all of which comes with safety problems (in most cases a self-made toy does not comply with safety regulations). Moreover, a self-made toy has a relatively short lifespan.
+P@57,762: Of the five families interviewed, only one said it engages in this kind of activity.
+H1@57,62: SELF-PRODUCTION
+Q@57,118: We define as self-made toys those tools whose makers are mainly the child or the people closest to them (relatives, school, etc.), and which involve materials from a variety of contexts. The concept of self-production also includes that of reworking and transformation.
+H2@57,244: REASONS
+H2@57,410: RESOURCES
+H2@57,576: CHARACTERISTICS
+H2@57,738: USEFUL DATA
+
+## p16
+H2@293,812: 18
+H3@129,258: REASONS
+H3@216,628: CHARACTERISTICS
+H3@364,224: RESOURCES
+L10@437,156: INDUSTRIAL | MATERIALS
+L10@367,124: SALVAGED | MATERIALS
+L10@292,156: OLD | TOYS
+L10@59,198: AFFECTIVE
+L10@41,225: PLAY- | RELATED
+L10@141,175: SOCIAL
+L10@209,198: INSTRUCTIVE
+L10@231,239: COST
+L10@336,707: LOW COST
+L10@115,669: AFFECTIVE VALUE
+L10@359,669: EPHEMERALITY
+L10@168,710: EDUCATION | IN REUSE
+L10@246,733: POTENTIALLY | DANGEROUS
+
+## p17
+H2@293,812: 19
+P@57,221: The following categorisation is based on the classification suggested by the U.S. Consumer Product Safety Commission*. Air guns and electronic products are not included.
+P@57,296: Thirteen types are considered, in an attempt to cover the whole world of toys that surrounds the child. The age from which each toy can be used is also suggested, together with the relationship that develops between child and toy.
+H1@57,62: TYPES
+H2@57,198: THE CATEGORISATION
+H2@57,273: CLASSIFICATION
+L8@418,768: * “Which toy for which child. A | consumer’s guide for selecting | <i>suitable toys”</i> pub. 285-286 CPSC | Washington D.C. 20207
+
+## p18
+H3@233,226: CONSTRUCTION
+L9@278,243: age:
+L8@271,256: +7 months
+H3@351,239: VEHICLES
+L9@351,256: age:
+L8@351,266: +1 year (rocking horse) | +3 years (tricycle)
+H3@131,562: CYCLES & RIDE-ONS
+H3@434,390: ACTION FIGURE
+L9@434,407: age:
+L8@434,418: +2 years
+H3@389,516: EDUCATIONAL
+L9@389,533: age:
+L8@389,544: +2 years
+H3@318,562: PRETEND PLAY
+H3@429,441: PLUSH TOYS AND | DOLLS
+L9@429,474: age:
+L8@429,485: + 0
+H3@81,466: PUZZLE
+L9@128,483: age:
+L8@114,493: +7 months
+H3@78,314: OUTDOOR
+L9@139,331: age:
+L8@124,341: +1 year
+H3@72,372: ARTS & | CRAFTS
+L9@116,406: age:
+L8@103,417: +3 years
+H3@152,251: BOARD GAMES
+L9@200,267: age:
+L8@188,278: +3 years
+H3@74,519: CATAPULTS
+L9@164,536: age:
+L8@149,547: +10 years
+H3@413,314: MUSICAL
+L9@413,331: age:
+L8@413,342: +0
+H2@293,812: 20
+
+## p19
+H2@293,812: 21
+P@57,195: This method of analysis draws on the eco-design guidelines*, grouping them into broad families to make them easier to understand. Industrial symbiosis is fundamental to eco-sustainable production, but industries find it hard to take up, for reasons of both profit and economic survival. We therefore decided to leave this factor out of the product analysis and mention it only where it exists, so as to exclude data of little value and obvious findings, such as non-compliance with the basic principle of industrial symbiosis.
+H2@57,433: PACKAGING
+P@57,451: Materials used Single-material/Multi-material Appropriate size Integration into the game or toy
+H2@262,561: MODULARITY AND COMPONENTS
+P@262,579: Ease of disassembly | Replaceability | Modularity
+H2@57,516: ECO-EDUCATION
+P@57,534: Reuse | Recycling | Zero waste | Use of alternative energy | Conservation | Repair
+H2@57,625: ORIGIN AND DISTRIBUTION
+P@57,643: Made in | Product destination | Origin of materials
+H2@263,367: FLEXIBILITY
+P@263,385: Adaptable Multiform Transformation (takes various forms but does not return to its original state) Multi-play Decoratable
+H2@57,364: LIFE
+P@57,383: Ease of collection and recycling | Exchange/Gift | Lifespan of the toy
+H2@262,478: ENERGY AND MATERIALS
+P@262,496: Secondary raw material Easily reprocessable raw material Alternative or basic energy to power play (kinetic energy...)
+H3@57,62: ECO-SUSTAINABILITY FACTORS
+L8@418,777: * “Il fare ecologico”, Cristina | Lanzavecchia, Turin, Mondadori | Editori
+
+## p20
+H2@293,812: 22
+H3@390,227: MODULARITY AND | COMPONENTS
+H3@329,645: FLEXIBILITY
+H3@455,503: ENERGY AND | MATERIALS
+H3@124,640: ORIGIN AND | DISTRIBUTION
+H3@52,502: ECO-EDUCATION
+H3@76,245: PACKAGING
+H3@269,166: LIFE
+
+## p22
+H1@207,538: THE ANALYSIS
+
+## p23
+H2@293,812: 25
+H1@57,61: CONSTRUCTION
+Q@57,120: Modularity is intrinsic to construction toys; it gives very high play flexibility and makes the product simpler to produce, dispose of and transport.
+H2@57,197: ÜBERSTIX®
+P@57,219: <i>Überstix®</i> is a toy based on an assembly system that brings into play elements foreign to the typical industrial children's toy. It teaches children to see new value in what is usually considered waste, turning it into something completely new and useful for play. Its great flexibility lets both children over 7 and adults enjoy building. The shapes are very varied, from the simple <i>Pirate Ship</i> to New York's Chrysler Building. It is a toy with high educational content, great flexibility and easy recyclability, thanks to its simple modules and its use of polyethylene. The pieces, however, are easily lost. <i>Überstix®</i> can be used with waste such as plastic bottles, caps, straws, paper clips and much more. It can also be combined with 8 other construction systems from other brands, including Meccano® and Lego®.
+H2@57,450: CITIBLOCS
+P@57,473: <i>Citiblocs</i> is a very simple construction system with no interlocking parts. The module is a rectangular block designed to give the best structural performance; the aim is to build a stable structure. The possible shapes are extremely varied, and the company particularly suggests building tower blocks. The materials are certified by the <i>Forest Stewardship Council (FSC)</i>, and the wood receives no surface coating. It comes from radiata pine, which grows very fast (especially in New Zealand) and is very light. Under optimal conditions, radiata pine can reach 60 m in 25–30 years. Once harvested, the wood is made into <i>Citiblocs</i> in Vietnam. It is a long-lived product, but if users one day decide to get rid of it, they will find collection and recycling systems hard to access.
+
+## p24
+L8@36,106: www.uberstix.com
+L8@36,125: +7 | Pirate Ship $17.99 | 145 pcs
+L8@36,164: Made in China
+L8@36,467: www.citiblocs.com
+L8@36,486: +3 | Box 52 pcs $15 | Box 1000 pcs $350
+H3@36,85: UBERSTIX
+H3@36,447: CITIBLOCS
+L8@459,146: Pieces | easily lost
+L8@470,222: Made in China | for the Western | market
+L8@455,596: Made in Vietnam | with New Zealand | wood for the | Western market
+L8@443,503: Collection and | reprocessing | hard for the | user to access
+L8@274,59: Reprocessable | Exchange/Gift
+L8@274,88: Heirloom potential
+L8@272,433: Exchange/Gift
+L8@272,452: Heirloom potential
+L8@359,322: Multiform
+L8@359,342: Adaptable
+L8@359,361: Can be assembled | with other products | and salvaged | objects
+L8@390,280: Polyethylene
+L8@121,279: Recycling/Reuse | Zero waste
+L8@123,644: Breaks down into | simple systems
+L8@387,640: Untreated FSC | radiata pine | wood
+L8@325,716: Multiform
+L8@362,132: Modularity
+
+## p25
+H2@293,812: 27
+H1@57,60: BOARD GAMES
+H2@57,197: RED WOOD GREEN CARDS ©
+P@57,219: This deck of cards proves that any everyday object can be produced sustainably without changing our system of values or imposing unreasonable costs on families or producers. <i>Red Wood ©</i> is the retail company of <i>Richard Edward Ltd©</i>, a London-based printer of board games. Its clients include companies of the calibre of Disney©, and it regularly handles the British production of Monopoly©. Red Wood Green Cards are FSC (Forest Stewardship Council) certified and made entirely in the United Kingdom, although the characteristics of the colours and inks used are not very clear.
+H2@57,393: PLAYRETHINK
+P@57,415: <i>Playrethink</i> is a timed game built around teaching the recovery, repurposing and reuse of everyday objects. The toy consists of cards showing objects to be “rethought” and a wheel divided into coloured segments that tells players which card to draw. The packaging itself becomes part of the toy, acting as the spinning base. <i>Playrethink</i> is made in the United Kingdom, entirely from <i>FSC</i> paper, and printed with vegetable inks. The product's longevity is ensured by the option of buying the game cards separately, although a large number is already supplied (98 pcs).
+Q@57,122: “The United Kingdom seems to be strongly committed to producing toys from certified paper, much less so with other kinds of material”
+
+## p26
+L8@36,105: www.redwoodcards.co.uk
+L8@36,124: +10 | 3,99£
+L8@36,153: DESIGNER | WaterHouse D&A
+L8@36,182: PRODUCT PROFILE | Eco-sustainable
+L8@36,466: www.playrethink.com
+L8@36,486: +12 | 24,95£
+L8@36,514: PRODUCT PROFILE | Eco-sustainable
+H3@36,66: RED WOOD | GREEN CARDS
+H3@36,447: PLAYRETHINK
+L8@159,541: Packaging is | the product itself
+L8@391,280: FSC paper
+L8@204,356: Made in UK
+L8@389,641: FSC paper | Vegetable-based inks
+L8@198,716: Made in UK
+L8@91,648: Revaluation | Reworking everyday | objects
+L8@273,42: Longevity
+L8@264,61: Traditional
+L8@254,80: Reprocessable | Exchange/Gift
+L8@274,421: Longevity
+L8@255,440: Reprocessable | Exchange/Gift
+L8@153,182: Matches the | size of | the product
+L8@92,364: Type of ink | not clearly | stated
+
+## p27
+H2@293,812: 29
+H2@57,196: JUMP ROPE
+P@57,219: <i>Green Toys Inc.</i> is a young toy company based in California. The big idea behind it is where its production material comes from: the company buys polyethylene milk containers from California's separate-collection firms and reprocesses them for production. Its products are distributed only in North America. <i>Jump Rope</i> consists of two plastic handles that can be opened to adjust or replace the rope, which is made of 100% organic cotton. The company regularly undergoes voluntary safety testing and has completely eliminated lead, bisphenol A and fragrances.
+H2@57,404: DREAMBALL
+P@57,427: <i>Dreamball</i> by <i>Unplug Design</i>, a Korean design studio based in Seoul, is a product with a strong social character that has not yet found a positive response from industry. Its aim is to give a real football to children living in developing countries or areas hit by natural disasters, who currently make balls from salvaged materials that do not play well or last. The <i>Dreamball</i> would be made from the shipping boxes containing humanitarian aid. Die-cut lines in the cardboard make it easy to pull out the strips, so the child can quickly weave a ball and start playing. The problem with this product could lie in its disposal: the places where it would be used usually lack waste disposal services, so it would end up as waste that cannot be reprocessed. It would also require redesigning the logistics of transporting and storing humanitarian aid, with assessments of space savings, cost reductions and the safety of the goods inside, which go beyond the very noble idea of giving toys to children who have none.
+H1@57,60: OUTDOOR
+
+## p28
+L8@36,106: www.greentoys.com
+L8@36,125: +5 | 9,99$
+L8@36,154: PRODUCT PROFILE | Eco-sustainable
+L8@36,468: www.unplugdesign.com
+L8@36,487: not in production
+L8@36,506: DESIGNER | Unplug Design
+H3@36,84: JUMP ROPE
+H3@36,447: DREAMBALL
+L8@454,144: The product is sold | as eco-friendly | but is not certified
+L8@254,61: Traditional
+L8@243,81: Reprocessable | Exchange/Gift
+L8@420,517: Waste that will never | be reprocessed for lack of | adequate collection systems
+L8@137,140: Essential
+L8@122,159: Single-material
+L8@121,179: Recycled paper
+L8@243,451: Reprocessable
+L8@160,489: Packaging is | the product itself
+L8@420,246: Secondary raw material | Polyethylene
+L8@420,275: Milk bottles
+L8@420,294: Organic cotton (rope)
+L8@362,114: Rope easily | replaced if | it breaks
+L8@141,324: Made in California | Distributed only in | North America
+L8@420,606: Secondary raw material
+L8@420,625: Cardboard
+L8@420,644: Single-material
+L8@363,685: Obtained from packaging | due for disposal
+L8@363,714: The child takes an active part | in making the toy
+L8@144,667: Humanitarian aid
+L8@68,687: Piggyback distribution: the toy is the packaging of the food supplies shipped
+L8@117,589: Recycling/Reuse | Zero waste
+
+## p29
+H2@293,812: 31
+H2@57,197: PLAYMAIS®
+P@57,219: "<i>Playmais ®</i> shows the idea of recycling and the principle of sustainability in a simple and fun way". So says the German company <i>The Cornpack GmbH & Co.KG</i> on its website* (without actually specifying how). The company holds the rights to produce and sell the product and belongs to Loick Biowertstoffe. <i>Playmais®</i> is made of corn starch, water and food colouring. How easily it biodegrades is visible at a glance when the pieces are dipped in water: if the product gets too wet, whether with water or saliva, it falls apart very quickly. Still, it is better for it to biodegrade quickly than to dry out and become useless, as commonly happens with ordinary dough and plasticine. The product has no environmental certification and is exported worldwide. It is sold in multi-material packaging, mainly cardboard, containing adhesives and plastics. It comes in sizes M (100 pcs), XM (250 pcs), L (500 pcs) and XL (1000 pcs), and in various other formats, including a Disney© pocket version with tools for shaping the pieces.
+H2@57,508: MAKEDO©
+P@57,530: <i>Makedo©</i> confirms the idea of the toy as an instrument of play. It consists only of a tool for cutting and piercing cardboard and connectors that let the child, by salvaging materials, create an infinite number of shapes. In this way young children learn to see value in the products we throw away every day and to regard them as resources. The pieces are made of a hard-wearing material, nylon, which can be reprocessed, although few places have plants for this. To address this, <i>Makedo©</i> runs a <i>Take-Back</i> programme: a user with a broken piece to dispose of should send it back (at their own expense) to the company's Australian headquarters. What is interesting about this process is not only how hard it is for such a programme to survive, but also that production is located in China. This bouncing from country to country aside, <i>Makedo©</i> remains a highly educational toy on environmental issues. The packaging is 100% recycled paper (not certified).
+H1@57,60: ARTS & CRAFTS
+Q@57,122: “Taking an active part in making the toy can be highly formative with regard to sustainability”
+L8@431,796: * www.Loick-Biowertstoffe.com
+
+## p30
+L8@36,106: www.playmais.com
+L8@36,125: +3
+L8@36,145: Playmais M size (250 pcs) €4.95
+L8@36,164: PRODUCT PROFILE | Eco-sustainable
+L8@36,470: www.makedo.au
+L8@36,489: +10 | Kit for one person $25
+L8@36,518: PRODUCT PROFILE | Eco-sustainable
+H3@36,86: PLAYMAIS
+H3@36,448: MAKEDO©
+L8@369,490: Easily replaced | connectors
+L8@424,246: Corn starch
+L8@424,265: Water
+L8@424,285: Food colouring
+L8@391,643: Nylon
+L8@391,662: Salvaged | materials
+L8@180,439: Becomes an | integral part of | the toy
+L8@180,477: 1st Polyethylene | 2nd 100% recycled | paper
+L8@359,321: Versatility
+L8@359,340: The child takes an active part | in making the toy
+L8@278,685: Multiform
+L8@261,705: The child takes | an active part | in making | the toy
+L8@454,174: The product is sold | as eco-friendly | but is not certified
+L8@454,538: The product is sold | as eco-friendly | but is not certified
+L8@189,99: Deteriorates quickly
+L8@191,118: Highly biodegradable
+L8@141,334: Made in Germany
+L8@272,416: Longevity
+L8@272,435: Reprocessable through | the company's | Take-back programme
+L8@68,612: Revaluation | Waste as a resource
+L8@448,641: Made in China for | the Western market
+L8@449,670: Material returned | to Australia
+
+## p31
+H2@293,812: 33
+H2@57,198: PRISONER OF THE TOWER
+P@57,220: The product belongs to the catalogue of <i>The Green Board Games Company</i>, an English company that designs and produces board games. As a product type, the puzzle could be among the easiest to produce sustainably. The company, however, has no environmental certification for the material, and states neither the type of inks used nor the origin of the paper. The product would be easy to reprocess, but in practice this is very difficult because users tend to keep it, sometimes without ever doing it. It is also hard to exchange or resell, because pieces are easily lost.
+H2@57,377: WELCOME!
+P@57,399: Welcome! is a toy designed by Karel Vranek. Halfway between a board game and a puzzle, it is played by two players, each with a sphere. It is a game of intuition that encourages social cooperation. Both spheres are made of discs with a central hole, held together by a pin. Looking at it, the mind wanders to possible developments of the toy: thanks to its interchangeable components, the product could be modified, perhaps helped by selling extra discs separately that, swapped with the existing ones, create new game dynamics, which would also make end-of-life disposal easier. It has the potential to become a traditional toy that every family must have.
+H1@57,60: PUZZLES AND BRAIN TEASERS
+
+## p32
+L8@36,109: www.greenboardgames.com
+L8@36,128: +10
+L8@36,147: 8£
+L8@36,166: PRODUCT PROFILE | Eco-sustainable
+L8@36,468: +8
+L8@36,487: Prototype
+L8@36,506: DESIGNER | Karel Vranek
+H3@36,445: WELCOME!
+H3@36,69: PRISONER OF | THE TOWER
+L8@364,469: Easy to take apart | to change/replace | components | if needed
+L8@90,612: Social | cooperation
+L8@385,283: Secondary raw material
+L8@166,334: Made in UK
+L8@434,117: The product is sold | as eco-friendly but is | not certified
+L8@452,155: The type of ink | used is not | stated
+L8@139,135: Secondary raw material
+L8@273,51: Long-lived
+L8@273,71: Reprocessable
+L8@273,90: Traditional
+L8@231,445: Longevity
+L8@215,464: Heirloom potential
+L8@212,483: Exchange/Gift
+L8@226,502: Resalable
+
+## p33
+H2@293,812: 35
+H2@57,200: DELTA SPECTRUM
+P@57,222: This toy belongs to the catalogue of the Italian company Alivola, which has been the “leader in Italy since 1981 in the production and distribution of kites, juggling equipment and wind toys”. The company states that for the past 6 years it has produced only part of its catalogue, mainly single-line kites and small related components such as tails. <i>Delta Spectrum </i>is part of this small production range. The product is very easy to disassemble, and some components could be replaced (they are not sold), but it suffers from the fragility inherent in this type of product. There are also no collection and recycling systems for polyester fabrics, so although the material is reprocessable, it will not actually be reprocessed. This is made worse by the lack of adequate information on disposal, and the product is often kept even when broken. Wind toys are nevertheless an excellent educational tool: they show how renewable natural resources can be highly useful for our purposes.
+H2@57,480: ECO-YOYO
+P@57,502: It belongs to a long line of products (not only from this company) whose primary resource is rubber trees that no longer produce sap. The sap is used to make latex; once a tree reaches the end of its productive life, it is felled and another is planted. ImagiPLAY™ manufactures in China with wood from across South-East Asia. As for the toy itself, it is a long-lived product through which the child learns the importance of looking after and caring for things, thanks to the replaceable weak component, the string. This feature is not specific to the product analysed here, but common to yo-yos and similar toys in general (diabolos, bolas and other juggling items).
+H1@57,60: CATAPULTS AND FLYING TOYS
+
+## p34
+L8@473,666: The product is | sold as | eco-friendly but | is not certified
+L8@36,105: +6 | 9,48€
+L8@36,144: www.alivola2.it
+L8@36,467: +6 | 6,99 $
+L8@36,505: www.imagiplay.com
+L8@36,524: PRODUCT PROFILE | Eco-sustainable
+H3@36,87: DELTA SPECTRUM
+H3@36,448: ECO-YOYO
+L8@390,281: Polyester
+L8@390,300: Wind is the | essential energy | that makes it work
+L8@358,109: Can be disassembled
+L8@358,128: Replaceable parts
+L8@390,645: Wood from spent | rubber trees | 1:1 replanting
+L8@362,468: The weakest | component, once broken, | can easily be | replaced
+L8@507,144: Fragility
+L8@444,163: Although reprocessable, | there are no | collection systems
+L8@443,497: Collection and | reprocessing | hard for the | user to access
+L8@76,247: Use of alternative | natural resources
+L8@157,337: Made in Italy
+L8@202,98: Reprocessing
+L8@209,118: Exchange/Gift
+L8@220,460: Traditional
+L8@210,480: Exchange/Gift
+L8@88,620: Conservation
+L8@434,584: Made in China | for the Western market | with South-East Asian wood
+
+## p35
+H2@293,812: 37
+H1@57,60: CYCLES & RIDE-ONS
+H2@57,198: GROW UP
+P@57,220: Designed by the Milan studio <i>MishiDesign</i>, <i>Grow-up</i> is at the cutting edge of extending a toy's life. Through careful design of its components, the studio has created a product that, as the child grows older, covers several types of toys and the different needs that boys and girls have as they grow. The toy can be taken apart and reassembled into its three designed forms (tricycle, pushchair and trolley). <i>Grow-up </i>is also sold in various colours and shipped disassembled, to keep assembly, transport and storage costs down.
+H2@57,391: WALKING ELEPHANT
+P@57,414: This now famous ride-on, discussed on every blog and magazine, is in the catalogue of the Thai company <i>PlanToys®</i>. The company pioneered the use of spent rubber trees in the production of wooden toys. It claims an eco-sustainable profile, and although many of its efforts in manufacturing are admirable, such as the use of the wood described above and soy-based adhesives, it does not tackle packaging design with the same conviction. Indeed, some of the products distributed by <i>PlanToys®</i> not only fail to respect the principle of reducing packaging but even add details such as wooden parts covering plastic packaging. The product is nevertheless very interesting, especially in how it works: Walking Elephant is not pushed but moves as the child rocks. Its price is appropriate to the type of toy and its lifespan. Although its components cannot be replaced, it is highly durable. This could become a classic among ride-on toys.
+
+## p36
+L8@36,105: www.mishidesign.net
+L8@36,124: +9 months | €99
+L8@36,153: PRODUCT PROFILE | Eco-sustainable
+L8@36,467: www.plantoysusa.com
+L8@36,486: +3 | 200$
+L8@36,515: PRODUCT PROFILE | Eco-sustainable
+H3@36,448: WALKING ELEPHANT
+H3@36,86: GROW-UP
+L8@326,354: Transforms into | different toys | as the child | grows
+L8@363,116: Ease of disassembly
+L8@363,135: Replaceable parts
+L8@389,560: Wood from spent | rubber trees | 1:1 replanting | Soy-based | adhesives
+L8@451,707: The product is sold | as eco-friendly but is | not certified
+L8@468,590: Made | in Thailand | for the Western | market | with South-East | Asian wood
+L8@443,494: Collection and | reprocessing | hard for the | user to access
+L8@230,97: Longevity
+L8@211,117: Exchange/Gift
+L8@129,178: Reduced | The object is shipped | fully | disassembled
+L8@127,323: Distributed disassembled | to optimise | costs and distribution.
+L8@473,234: The product is | sold as | eco-friendly but | is not certified
+L8@443,143: Collection and | reprocessing | hard for the | user to access
+L8@263,434: Longevity
+L8@244,454: Exchange/Gift
+
+## p37
+H2@293,812: 39
+H1@57,60: PRETEND PLAY
+H2@57,198: ARCHI-TÉLÉVISION
+P@57,220: <i>Cartonchic</i> is the name of the young French company that produces <i>Archi-télévision</i> and many other cardboard toys. “Toys now have a short life, which is why they must be <i>ecological and recyclable”</i>, the company states on its website. This product is aimed at pretend play: one side of the cardboard is printed with a television and the other with a kitchen, so when the child tires of being a TV presenter, they can turn the toy round and play at imitating their parents in the kitchen. The paper is <i>FSC</i> and <i>PEFC</i> certified. The toy itself has a short life, but this goes hand in hand with how easy it is to recycle.
+H2@57,394: CARDBOARD TREEHOUSE
+P@57,416: If we wanted to discuss interaction with the product and open-endedness as both an educational and a sustainable value, this product would undoubtedly be the reference. Calafant© is a German company born somewhat by chance. Boris Schimanski, a well-known German cardboard artist, is said to have built a simple cardboard castle for his son and given him some paints. The makeshift structure apparently held more than he had imagined, and the child would not leave that fantastic play tool. From there came the idea of setting up a business making simple cardboard toys, whose core philosophy is interaction that transforms the product into something closer to the child, and the chance for the child to express themselves as fully as possible. The material is entirely recycled, and this product too has no eco-sustainability certification. Cardboard treehouse is made entirely in Germany and sold as flat sheets, which brings advantages for shipping, company storage and keeping it at home.
+
+## p38
+L8@36,104: http://www.cartonchic.fr
+L8@36,123: +5 | 32€
+L8@36,152: DESIGNER | Clara Courtaigne
+L8@36,181: PRODUCT PROFILE | Eco-sustainable
+L8@36,467: www.calafant.de
+L8@36,486: +3 | 24,99$
+L8@36,515: PRODUCT PROFILE | Eco-sustainable
+H3@36,85: ARCHI-TÉLÉVISION
+H3@36,448: CARDBOARD TREEHOUSE
+L8@223,59: Short life matched by | ease of recycling
+L8@256,88: Reprocessable
+L8@274,417: Short life matched by | ease of recycling
+L8@274,446: Reprocessable
+L8@421,255: FSC and PEFC paper
+L8@421,275: Single material
+L8@361,329: Several ways | to play in one
+L8@149,336: Made in France
+L8@360,693: Decoratable
+L8@424,611: Secondary raw material
+L8@424,630: Single material
+L8@473,496: The product is | sold as | eco-friendly but | is not certified
+L8@138,693: Made in Germany
+
+## p39
+H2@293,812: 41
+H1@57,60: EDUCATIONAL
+H2@57,198: WINDMILL GENERATOR
+P@57,220: <i>4M Industrial Development Ltd.</i> is a Chinese manufacturer of educational and creative toys. In particular, its GreenScience science series includes <i>Windmill Generator</i>, together with other products that use salvaged materials as an energy source and to build the game. To work, these toys need salvaged products (such as plastic bottles and cans). Although it contributes to education on sustainability issues, the product is very hard to reprocess. It is very unlikely that these products, with their minimal electrical components, will be disposed of properly, especially as collection systems do not meet users' needs.
+H2@57,408: TUBÒ PITAGORICO
+P@57,431: It is a product of the long-established Italian company <i>Quercetti & Co. S.p.a.©.</i> This educational toy teaches children over 6 their times tables and division. It consists of two tubes that slide one inside the other: one in polyethylene and the other, like the two side knobs fitted onto it, in polypropylene. The object is very easy to disassemble and its material is easily reprocessed. <i>Quercetti & Co. S.p.a. ©</i> also manufactures entirely in Italy and exports worldwide. However, the packaging was not designed with efficient distribution in mind: it clearly aims at showing off the product, but just as clearly ignores saving material and optimising space.
+
+## p40
+L8@36,107: www.4m-ind.com
+L8@36,126: +8 | 9,56 £
+L8@36,155: PRODUCT PROFILE | Eco-sustainable
+L8@36,471: www.quercetti.it
+L8@36,490: +5 | 15€
+H3@36,83: WINDMILL GENERATOR
+H3@36,449: TUBÒ PITAGORICO
+L8@451,131: The product is sold | as eco-friendly but is | not certified
+L8@483,215: Hard to | reprocess
+L8@470,290: Made in China | for the Western | market
+L8@271,91: Exchange/Gift
+L8@271,445: Reprocessable | Exchange/Gift
+L8@390,277: Polyethylene
+L8@389,580: Polyethylene
+L8@389,599: Polypropylene
+L8@158,698: Made in Italy
+L8@121,277: Recycling/Reuse
+L8@143,297: Zero waste
+L8@124,316: Use of alternative | energy
+L8@370,173: Modularity
+L8@370,192: Can be assembled with | other products and | salvaged objects
+L8@362,499: Highly disassemblable
+L8@459,531: Distribution is | poorly optimised | because of unsuitable | packaging
+L8@457,621: Excessive packaging
+
+## p41
+H2@293,812: 43
+H1@57,60: PLUSH TOYS AND DOLLS
+H2@57,200: EFLANT
+P@57,222: In 2009 the US company <i>Dreaming Lion LLC ©</i> released a series of plush toys called <i>Aminals™</i> (the swapped consonants are deliberate), promoted as “Based on children's imagination”, and their unusual shapes seem to bear this out. The plush toys are 100% organic cotton, meaning that the crops are not GMO, the soil undergoes crop rotation and no pesticides are used (cotton growing is the most pesticide-dependent farming activity)*. Confirming this, the product is <i>SKAL</i> and <i>GOTS*</i> certified. It is made in the United States, and the company suggests recycling when it is time to dispose of it, but it can also be composted by following simple instructions on the website.
+H2@57,410: PEAT
+P@57,432: This April, on the day the world now knows as Earth Day, the <i>Greenzys©</i> line, designed by product designer Lisa Keyser, was launched in New York, and<i> Peat</i> is part of it. The series, made up of seven other soft green animal-shaped toys, is the tip of a large marketing strategy that mainly involves children's books. By creating an imaginary world of green creatures who champion nature, children are supposed to learn equally green behaviour. When buying the product, the child receives a certificate saying that the company has planted a tree as a result of the purchase. Setting aside the fact that this is waste at source, this kind of strategy could lead the child to think that consumption and nature are directly proportional (my consumption benefits the environment). Beyond how questionable such a strategy is with regard to environmental issues, it is important to note that teaching mechanisms of this kind, that is, creating imaginary worlds associated with the toy, could be used widely and very effectively for children's eco-education. Finally, the toy is made in China by <i>Kids Preferred™</i>, a company specialising in stuffed toys. The materials are soy-fibre fabrics; worldwide distribution is planned, but at present it is available only at the <i>FAO Schwarz store </i>in New York City.
+L8@401,796: * From the “Global Organic Textile Standard”
+
+## p42
+L8@36,107: www.aminaldolls.com
+L8@36,126: +9
+L8@36,145: 24,99$
+L8@36,164: PRODUCT PROFILE | Eco-sustainable
+L8@36,468: www.greenzys.com
+L8@36,487: +3
+L8@36,506: 29.99$
+L8@36,525: DESIGNER | LISA KEYSER
+L8@36,554: PRODUCT PROFILE | Eco-sustainable
+H3@36,84: EFLANT
+H3@36,446: PEAT
+L8@271,50: Compostable
+L8@271,69: Reprocessable
+L8@271,88: Exchange/Gift
+L8@274,432: Reprocessable
+L8@274,451: Exchange/Gift
+L8@165,692: Made in China
+L8@113,518: Recycled paper
+L8@52,615: Creating imaginary worlds | linked to sustainability
+L8@421,247: 100% organic cotton
+L8@421,267: Vegetable dyes
+L8@421,286: SKAL and GOTS | certification
+L8@387,644: Soy-fibre fabrics | and stuffing
+L8@159,334: Made in USA
+L8@465,510: Made in China, | distributed | worldwide
+L8@465,598: Connections | “The more I consume, the more | I respect nature”
+
+## p43
+H2@293,812: 45
+H1@57,60: ACTION FIGURE
+H2@57,197: CUBEBOT
+P@57,219: <i>Areaware</i> is a New York manufacturer that works closely with designers. <i>Cubebot </i>is the result of one of these fruitful collaborations. The project was created by designer David Weeks (also from New York), inspired by the Japanese Shinto kumi-ki puzzle, and it bridges the robot (modernity) and the traditional Eastern toy. Rhetoric aside, it is a long-lived product made with growing environmental needs in mind. The material is cherry wood from managed plantations, <i>FSC</i> certified. Interestingly, although its toys meet many environmental sustainability requirements, the company does not make this a selling point. Thanks to its joints, <i>Cubebot</i> can take on a great many positions, but above all it can be folded into a cube occupying 6.35 cm² (2.5 inch²), which means less space and better use of it during storage and distribution.
+H2@57,465: GARY
+P@57,487: It is designed and produced by the Swedish company <i>Our Children's Gorilla </i> following production practices dictated by certifications, at least as regards materials. It has a strongly traditional character, mainly due to its handcrafted look, the type of materials used and the fact that the product receives no particular surface treatment apart from a beeswax finish. It is a remarkably long-lived and durable toy; it is easy to imagine how, thanks to the emotional bond that forms, the child will keep a product like this for a long time, first as a toy and later as a memento of childhood. The company states on its website: ”Our efforts are directed at producing <i>timeless toys”</i>. The cost of <i>Gary,</i> however, is very high compared with competitors, which makes it a product for the few who have the means or the sensitivity to buy such a product.
+
+## p44
+L8@36,106: www.areaware.com
+L8@36,125: +4 months
+L8@36,145: 25$
+L8@36,164: Designer | David Weeks
+L8@36,471: www.ourchildrensgorrilla.com
+L8@36,490: +4
+L8@36,509: 75£
+L8@36,528: PRODUCT PROFILE | Eco-sustainable
+H3@36,83: CUBEBOT
+H3@36,448: GARY
+L8@358,325: Folds into a | cube for easier | storage
+L8@423,246: FSC cherry wood
+L8@423,265: Elastic bands
+L8@425,614: FSC-certified oak | and pine wood
+L8@425,643: Beeswax
+L8@425,662: Hemp
+L8@143,705: Made in Sweden
+L8@59,618: Products can | have an emotional life
+L8@267,69: Longevity
+L8@248,88: Exchange/Gift
+L8@161,327: Made in USA | New York
+L8@278,433: Long-lived
+L8@254,452: Exchange/Gift
+L8@443,143: Collection and | reprocessing | hard for the | user to access
+L8@443,497: Collection and | reprocessing | hard for the | user to access
+
+## p45
+H2@293,812: 47
+H1@57,60: MUSICAL
+H2@57,197: PEEK-A-BOO
+P@57,219: It belongs to <i>Sugarbooger™</i>, a label owned by the Californian brand <i>Ore Originals Inc.©</i>. The company, based in Long Beach, has been making children's products for twenty years. Its catalogue includes items in both (recycled) plastic and wood. <i>Peek-a-boo</i> is a rattle made of European beech (which also grows in North America), an unusual choice for a toy given the material's instability and the fact that we are more used to seeing it associated with winemaking than with children's products. The wood is painted with water-based paints (which does not mean they are eco-sustainable) and protected with beeswax. Everything is threaded on a cord. Although the product does not provide for it, this type of assembly could give users plenty of room to customise it by adding or removing discs. It would be interesting to see single discs sold in shops, so users could choose the ones they like. The product is fairly expensive, and being able to choose how many pieces to buy would not only be a sustainable choice (because I buy as many as I need) but could also benefit the company through savings in production time and better storage and distribution.
+H2@57,522: ECOMIC
+P@57,545: Made by the English company <i>Ecotronic™</i>, with production in China, <i>Ecomic</i> is a microphone that amplifies the voice and plays music, all powered by a dynamo. The toy has a lever that, when turned, charges the energy it needs to work. Doing away with batteries is the big advantage of this product, both for parents, who no longer have to buy them, and for the landfills where they usually end up. The packaging is made of recycled paper, and the graphics are printed on a separate sheet that holds the two halves of the shell together. The product raises several disposal problems. Although electronic products are generally hard to dispose of, the lack of effective services (especially collection) does not help. Companies should make disassembly easy and effective within the limits of child safety. The company does not state the types of plastic, which makes separation for recycling difficult; since this product does not have a particularly long life, it should at least meet requirements of this kind, so that further waste that is theoretically reprocessable does not end up in landfill.
+
+## p46
+L8@36,105: www.oreoriginals.com
+L8@36,124: 0–6 months
+L8@36,143: 17$
+L8@36,469: www.russimco.com
+L8@36,488: +5 years
+L8@36,507: 9,20£
+H3@36,83: PEEK-A-BOO
+H3@36,446: ECO MIC
+L8@421,244: Beech wood
+L8@421,263: Beeswax | Surface treatment
+L8@159,328: Made in USA | California
+L8@273,90: Exchange/Gift
+L8@362,132: Can be disassembled
+L8@443,115: Collection and | reprocessing | hard for the | user to access
+L8@443,497: Collection and | reprocessing | hard for the | user to access
+L8@258,452: Exchange/Gift
+L8@171,542: Recycled
+L8@109,561: The product is described | on a paper band | that holds together the two | unprinted halves
+L8@481,595: Hard to | disassemble
+L8@390,646: Dynamo | powered
+L8@465,667: Made in China, | distributed | worldwide
+L8@451,749: The product is sold | as eco-friendly but is | not certified
+L8@453,787: The type of plastic | is not stated
+
+## p47
+H2@293,812: 49
+H1@57,60: VEHICLES
+H2@57,197: DINO ADVENTURE RIG
+P@57,219: <i>Dino Adventure Rig</i> is a toy produced by <i>SprigToys™</i>, a company founded by two designers. While design takes place in Colorado (USA), the products are made in Canada, close to the sources of the materials they use. By combining recycled plastics and sawdust, <i>SprigToys™</i> has created a composite material called <i>SprigWood™</i>, from which the whole product line is made. The initiative is very interesting, but it is not very clear how disposal is supposed to work. The vehicles have a dynamo system (so no batteries) that lets the toy be powered by the child's interaction. All the company's products are interchangeable. The packaging is made of recycled material, without adhesives or plastics.
+H2@57,410: H2GO
+P@57,432: This vehicle is a remote-controlled toy made in China by <i>Horizon Fuel Cell Technology</i>, a research company in the field of renewable energy. What at first glance might look like a wonderful eco-sustainable toy turns out, on closer inspection, to be a big flop. <i>H2GO</i> runs on hydrogen. A small solar panel mounted on a separate device transfers energy to a container (also separate) holding water, from which the hydrogen is obtained; this is then transferred into the vehicle to power it. Counting the remote control, three different devices are needed to operate a toy that could actually fulfil its play function just by being pushed by hand. Moreover, a product like this is hard to take apart and recycle. This is a product the market does not need, one that does not help children understand sustainability issues, at a price that in any case exceeds what is reasonable for a product of this kind.
+
+## p48
+L8@36,106: www.sprigtoys.com
+L8@36,125: +3
+L8@36,144: 24,99$
+L8@36,468: www.horizonfuelcell.com
+L8@36,487: +9
+L8@36,506: 150$
+L8@36,526: designer | prof. Luigi Colani
+H3@36,83: DINO ADVENTURE RIG
+H3@36,446: H2GO
+L8@363,595: Hydrogen powered
+L8@409,648: Complex to dispose of because of the various materials involved
+L8@410,677: Exchange and gifting are | discouraged by the monetary | value of the product
+L8@481,502: Hard to | disassemble
+L8@464,750: Many materials | involved, hard | to identify
+L8@467,788: No environmental certification
+L8@113,642: Use of alternative | energy
+L8@422,246: Secondary raw material | from plastic | and wood: Sprigwood™
+L8@422,285: The vehicles are powered | by a dynamo | driven by the | child's strength
+L8@363,113: Components | easy to | disassemble
+L8@484,133: Disposal | route not | clear
+L8@105,324: Made in Canada, near | the areas the | material comes from
+L8@468,570: Made in China, | distributed | worldwide
+L8@146,178: Single-material
+L8@144,197: Recycled paper
+L8@266,69: Longevity
+L8@266,88: Exchange/Gift
+
+## p50
+H1@211,538: RELATIONSHIP
+H3@202,580: TOYS / PLAYERS
+
+## p51
+H2@293,812: 54
+P@36,231: The following analysis is based on interviews and trips made during a year and a half of research, spent between trade fairs, e-mails, phone calls and fieldwork: an adventure in which many things came to light. Five families of various compositions and social backgrounds were interviewed, along with two schools (one private, one public), two shopkeepers, a large number of company sales representatives and children's storytellers. By players in the relationship with the toy we mean:
+P@36,490: These are then described according to the main themes of:
+H1@36,62: RELATIONSHIP
+H3@36,104: TOY / PLAYERS
+H2@36,206: THE ANALYSIS
+Q@36,131: << There's nothing like being a designer and seeing a kid throw himself on the floor of a "Toys r' us" or "Target" and refuse to go another step until his mom buys your toy. Let me tell you that's the biggest rush of my life>> Matt Taylor*
+L8@376,729: * Creator of He-Man© and lecturer in Toy Design at the "Otis College of Art and Design", Los Angeles
+L8@376,768: Interview of 18-12-2007 with Frances Anderton for "KCRW Design and Architecture" - "The serious business of designing toys"
+H2@36,403: PARENTS
+H2@36,548: ACQUISITION
+H2@36,452: TEACHERS
+H2@36,379: DISTRIBUTORS
+H2@36,526: INFORMATION
+H2@36,428: CHILDREN
+H2@36,569: DISPOSAL
+
+## p52
+H2@293,812: 55
+H3@415,257: PARENTS
+H3@110,624: CHILDREN
+H3@424,624: TEACHERS
+H3@104,257: DISTRIBUTORS
+L8@65,154: RETAIL CHAINS
+L8@129,113: Specialist | shops
+L8@390,687: Private school
+L8@188,141: Non-specialist | points of sale
+L8@487,687: Public school
+
+## p54
+H1@180,538: DISTRIBUTORS
+H3@251,580: RETAILERS
+H3@438,182: ACQUISITION
+H3@431,94: INFORMATION
+H3@443,279: DISPOSAL
+
+## p55
+H2@293,812: 58
+L8@413,758: *1 www.toyassociation.org
+L8@413,777: *2 www.nurembergtoyfair.com
+L8@413,797: *3 (www.china-toy-expo.com)
+P@36,371: Annual trade fairs are a major source of information, because that is where new products are presented. They are mainly places for business deals. The main international ones are the <i>"New York Toy Fair" </i>organised by the "Toy Industry Association Inc."*1, the German "Spielwarenmesse International <i>Toy Fair"</i> in Nuremberg and the <i>"China Toy Expo"</i> in Shanghai. Unlike the others, the latter is organised by material rather than by toy type or rented stand space. This way of dividing the exhibition could greatly help the inclusion of areas reserved for companies in the eco-friendly market. Something I noticed when I had the chance to visit the <i>"London Toy Fair '10",</i> organised by the <i>"British Toy & Hobby Association"</i> (www.toyfair.co.uk), is that there is no space reserved for this growing market, and products designed with environmental sustainability in mind have little visibility. This is also very awkward for distributors who are interested in, or already sell, eco-sustainable products. Reserving specific areas for products that make environmental sustainability a virtue would spread environmental issues more widely among professionals in the sector and create (or give the appearance of) a strong, clearly identifiable category, also making it easier for buyers who are not sustainability experts to inform themselves (wholesalers are not experts on environmental issues, and shopkeepers even less so, with a few exceptions).
+H1@36,61: INFORMATION
+H2@36,342: TRADE FAIRS
+H2@36,197: INFORMATION CHANNELS
+P@36,222: The interviews revealed that distributors depend almost entirely on suppliers (wholesalers) for information. Suppliers inform shopkeepers about new products, safety (which is then checked through the presence of the CE or ASTM mark), environmental issues and any hazards of the toys distributed. This happens with specialist retailers and large-scale retail, and leaves all non-specialist shops (such as newsstands) out of the information channel.
+
+## p56
+H2@293,812: 59
+H3@146,270: EXISTENCE
+H3@376,270: SAFETY
+H3@401,547: HAZARDS
+H3@143,537: ENVIRONMENTAL
+L10@250,218: MASS MEDIA
+L8@250,230: Television
+L8@250,250: Trade magazines
+L10@182,94: TRADE FAIRS
+L10@244,591: TRADE FAIRS
+L10@491,327: APPEARANCE OF | THE TOY
+L10@446,95: BRAND
+L10@373,181: SUPPLIERS
+L10@500,185: CERTIFICATES
+L10@75,218: SUPPLIERS
+L10@89,349: BRAND
+L10@481,612: SUPPLIERS
+L10@113,479: SUPPLIERS
+L10@146,664: APPEARANCE OF | THE TOY
+L10@57,544: CERTIFICATES
+L10@445,464: OFFICIAL RECALLS
+L8@55,230: Main channel
+L8@146,691: Many products are | labelled eco just | because they have | wooden parts or | a handcrafted look
+L8@146,749: The problem of environmental simulacra
+L8@57,559: Unknown to most; | understanding them | requires in-depth | knowledge of | environmental organisations | and issues
+L8@434,625: Who, as industry | representatives, are | responsible for withdrawing | dangerous products | and then refunding | shopkeepers
+L8@441,477: No knowledge of | RAPEX and CPSC
+L8@89,364: Especially in the US | market, brands with | an eco image are | perceived as | eco-sustainable regardless | of the product's actual | characteristics
+L8@182,106: Access mainly limited | to large-scale retail, | high-volume shops | and specialists
+L8@182,154: Where new products | are presented
+L8@244,605: There is no area dedicated to eco-toys
+L8@469,350: Provides a safety | guarantee that people | rely on | (sometimes blindly)
+L8@446,108: Provides a safety | guarantee that people | rely on (sometimes | blindly)
+L8@367,195: Formal | reassurance about | product | safety
+L8@471,199: The reference is | the ASTM mark in the US | and the CE mark in the EU
+
+## p57
+H2@293,812: 60
+H1@36,61: ACQUISITION
+P@36,200: Toys are acquired through the same channels as other products. Distributors are usually supplied by wholesalers, or they can be supplied directly by manufacturers, though this applies only when the company and the distributor are in the same country or at least close to each other.
+P@36,307: The reasons for buying a particular product are mainly linked to profit and demand. Demand is closely tied to the reasons why parents and schools buy. Clearly, distributors act to maintain their profit and usually change direction only when they expect a gain. These two factors are in turn influenced by the selection factors:
+H2@36,420: QUALITY
+H2@36,454: PRODUCT TYPE
+H2@36,488: CHILD'S STAGE OF DEVELOPMENT
+H2@36,177: CHANNELS
+H2@36,283: REASONS
+
+## p58
+H2@293,812: 61
+H3@274,563: REASONS
+L10@261,663: SELECTION FACTORS
+L10@122,592: DEMAND
+L10@442,592: PROFIT
+L10@287,771: QUALITY
+L8@224,790: Play ∣ Visible ∣ Safety ∣ Environmental
+H3@279,263: CHANNELS
+L10@223,133: WHOLESALERS
+L10@331,103: MANUFACTURERS
+L8@329,116: Common only | for national distribution | and short | distances
+L8@228,146: Main
+L8@69,607: Influenced by the purchasing | reasons of parents | and schools
+L8@442,607: Maintained
+L8@442,626: Expected
+L10@406,771: CHILD'S STAGE | OF DEVELOPMENT
+L10@127,771: PRODUCT | TYPE
+
+## p59
+H2@293,812: 62
+H1@36,61: DISPOSAL
+H2@36,241: RETURNS
+P@36,264: Returns are the most common way products are disposed of. They can have different causes: defects and recalls. If a product is defective, it is usually taken back by the wholesaler, who should replace it with compliant products, though this does not always happen*2.
+H2@36,348: RECALLS
+P@36,371: What has just been said about defective products also applies here, except that the return is requested not by the distributor but by the manufacturer (voluntary recall) or by official recall bodies (external recall) that protect consumers, such as the European RAPEX and the American CPSC. Recalls mainly affect specialist distributors and large-scale retail, often overlooking non-specialist or temporary distributors, which are in fact also the most exposed to the risk of counterfeit toys, along with online resale. Products are recalled because of choking, strangulation, poisoning, flammability, entrapment, hearing damage and much more. In the United States in 2009, toys accounted for 10% of all recalled children's products, equal to 35 products (more than 4,000,000 units). In six cases the recalls followed reports of injuries and in one case a fatal accident*3 (injuries do not stop after a recall: in 2008, 19 deaths in the United States were caused by toys). In Europe the share reaches 32% of all recalls, but injury figures are not available. Safety is obviously a fundamental aspect of the product, and we must always work to maximise it, both to protect users and to avoid needless movements of products.
+H2@36,715: UNSOLD STOCK
+P@36,737: This happens when a product does not sell. It is fairly common, especially among small and non-specialist distributors. It usually leads to the product being returned to the supplier or donated to charity, although the latter does not seem very common.
+Q@36,114: "An estimated 12 per cent of toys on the market are counterfeit... 70 per cent of the world's counterfeits come from South-East Asia (mainly China, but also Thailand, Taiwan, Hong Kong and Korea), and 60 per cent are destined for the European Union." *1
+L8@376,710: *1 "The counterfeit and fake goods market knows no crisis and turns over 18 billion" Marketing Journal 29-11-'09
+L8@376,749: *2 Interview with Giochi Giocattoli
+L8@376,768: *3 "2009 Recall Report - The year of nursery product" Kids in danger 2010
+L8@376,797: *4 "RAPEX - Annual Report 2009"
+
+## p60
+H2@293,812: 63
+L8@492,64: By the | companies
+L8@448,215: European recall body
+L8@446,562: Rare behaviour
+L8@79,559: Fairly common behaviour, | especially among | temporary or | non-specialist retailers
+L8@438,249: American recall body
+L8@223,80: Choking hazard
+L8@214,99: Strangulation hazard
+L8@280,118: Lead
+H3@477,170: EXTERNAL
+L10@329,173: SAFETY | RECALL
+L8@211,196: Defective
+L10@518,198: RAPEX
+L10@524,234: CPSC
+L10@269,66: REASONS
+L10@485,50: VOLUNTARY
+L10@407,106: TYPE
+H3@434,541: CHARITY
+H3@94,541: UNSOLD STOCK
+H3@251,251: RETURNS
+L10@272,268: TO THE WHOLESALER
+
+## p62
+H1@221,538: PARENTS
+H3@438,102: INFORMATION
+H3@440,200: ACQUISITION
+H3@444,295: DISPOSAL
+
+## p63
+H2@293,812: 66
+H1@36,61: INFORMATION
+Q@36,120: "Our mission is to provide parents and others with babies and young children a resource for exploring and researching modern, sustainable, healthy design for kids." Inhabitots.com
+H2@36,257: INTERNET AND ONLINE MAGAZINES
+H2@37,473: APPEARANCE OF THE TOY
+H2@36,350: BRAND
+H2@36,747: HAZARDS
+H2@37,625: SHOPPING STROLLS
+P@36,276: From safety to sustainability, blogs, social networks and online magazines play a fundamental role. Through these media, users learn not only about products and their characteristics but also about news on the hazards of certain products, which would otherwise never reach them.
+P@36,194: Users discover that a toy exists, check its safety and possibly its environmental quality; finally, while using it, they may come across information about its hazards. From the analysis we obtain five cornerstones of the information system:
+P@37,493: This is a key factor in understanding a toy's safety and durability. Parents assess whether there are potential dangers for the child and at the same time assess how long it will last, without any consideration of disposal. From the toy's appearance, users also draw inferences about its environmental sustainability, which is often associated with the material. We need systems that make users understand that a product's eco-sustainability is not linked solely to the material used.
+P@36,370: Information coming from the image built around the company is fundamental. Parents buy toys from big brands with their eyes closed, without even considering that the product might be counterfeit or otherwise unsafe. The same happens with toys sold as eco-friendly and natural, which are bought with the idea of making a green purchase, without checking whether they have a real environmental certification.
+P@36,766: Parents learn about toy hazards mainly by word of mouth. None of the interviewees showed any knowledge of recall bodies.
+P@37,644: A fairly common phenomenon is parents taking strolls (not necessarily to buy) around shops. On these occasions they can assess products more thoroughly. This is an important moment of family time and discovery that distributors should encourage more, turning the shop into an experience the family will want to repeat.
+
+## p64
+H2@293,812: 67
+H3@145,270: EXISTENCE
+H3@376,265: SAFETY
+H3@352,548: HAZARDS
+H3@191,548: ENVIRONMENTAL
+L10@93,325: CHILD
+L10@139,105: PLACE OF PURCHASE
+L10@235,201: INTERNET AND MAGAZINES
+L10@423,122: APPEARANCE OF THE TOY
+L10@371,175: BRAND
+L10@501,320: CERTIFICATES
+L10@80,189: TELEVISION
+L10@388,675: TELEVISION
+L10@107,571: BRAND
+L10@327,600: WORD OF MOUTH
+L10@76,441: APPEARANCE OF THE TOY
+L10@510,602: INTERNET
+L10@159,677: INTERNET
+L10@230,610: CERTIFICATES
+L10@448,436: OFFICIAL RECALLS
+L8@71,203: Main channel
+L8@50,222: Advertising and programmes
+L8@78,340: First point | of reference
+L8@76,454: Many products are | labelled eco just | because they have | wooden parts or | a handcrafted look
+L8@76,512: The problem of environmental simulacra
+L8@159,688: A very young channel, but with strong potential
+L8@159,727: Many websites and blogs | deal with sustainable | toys – see | www.inhabitots.com
+L8@230,623: Unknown to most; | understanding them | requires in-depth | knowledge of | environmental | organisations and issues
+L8@325,613: The most direct | channel; it | fosters | preconceptions and | misinformation
+L8@369,689: In Europe it is limited | to reporting | toy seizures | and scandals
+L8@363,747: In the United States, | it also reports | recalls and | the steps | consumers | should take
+L8@468,613: Few magazines, but | fairly many | websites, deal with | these issues
+L8@423,450: Voluntary or external: the | reference bodies are the | European RAPEX and the US CPSC. | While the latter is fairly | well known in the USA, in the EU | RAPEX is unknown to most.
+L8@62,585: Especially in the | US market, | brands with an | eco image are | perceived as eco- | sustainable regardless | of the product's | actual | characteristics
+L8@70,681: The problem of | environmental | simulacra
+L8@131,120: Fairly influential channel
+L8@116,139: Favoured by family strolls
+L8@234,214: Channel used by a | minority
+L8@469,134: Provides a safety | guarantee that people | rely on | (sometimes blindly)
+L8@371,188: Provides a safety | guarantee that people | rely on (sometimes | blindly)
+L8@472,333: The only point of reference | for families: | the CE mark
+
+## p65
+H2@293,812: 68
+H1@36,61: ACQUISITION
+Q@36,112: "When he saw that mountain of parcels, his immediate reaction was wonder and amazement. Then he opened the first one, his eyes widened in surprise, and he immediately started playing with his new fire engine, ignoring all the others" Interview with a mother*
+H2@36,447: THE CHANNELS
+H2@36,213: REASONS AND SELECTION FACTORS
+P@36,464: Parents say they buy one or two products a week at non-specialist points of sale (newsstands). An average based on this gives an enormous number of products: about 52 toys a year from this channel alone. This is encouraged by the low cost of the products and how easy they are to find. It is essentially a fast-toy channel: the toy loses its play and educational importance, dampening the excitement that can come from getting a toy one has really longed for*. Large-scale retail and specialist shops are mainly used for occasional purchases such as birthdays and holidays. Hand-me-downs within the family are a very important factor in extending a product's life. They save parents money, but they also remove safety concerns, because the source is deeply trusted, which can keep dangerous and non-compliant products in circulation. The internet, although used by many, still raises serious doubts about product quality. The chance of buying non-compliant toys is high, especially on sales and online auction sites, where both private individuals and businesses can sell. Charity through social aid organisations is the least used channel, for several reasons. The first is how hard it is to find where these initiatives take place; the second is the social status attached to accepting a used or donated product, which can cause emotional difficulty and sometimes humiliation.
+P@36,229: The reasons for buying can be divided into good ones, linked to affection, celebration, reward and education (conveying values), and bad ones. The latter can be driven by parents' preconceptions about their own image and the child's, linked to mechanisms of control, prompted by acts of compensation for past dissatisfactions, or meant to fill a physical or emotional absence (gift = affection). What further influences the purchase of a product are the selection factors. It is astonishing to see that quality comes among the last considerations a parent makes when buying. It is preceded by price relative to the product's quality, the type of toy, its size and lifespan, the available budget and any incentives such as discount vouchers and other sales strategies. The most important factor is the child's request, which can sometimes override all the other factors.
+L8@376,768: * "Che gioco gli compro? Una guida per scegliere fra mille proposte" [What toy should I buy? A guide to choosing among a thousand options] pp. 60-62, Giulia Settimo, RED! edizioni - Milan 2010
+
+## p66
+H2@293,812: 69
+H3@279,252: CHANNELS
+H3@274,563: REASONS
+L10@413,122: INTERNET
+L10@349,68: FAMILY HAND-ME-DOWNS
+L10@136,234: NON-SPECIALIST
+L10@114,489: PARTIES
+L10@471,425: COMPENSATION
+L10@497,500: CONTROL
+L10@114,550: AFFECTION
+L8@114,564: High frequency | monthly/weekly
+L8@502,512: Very common
+L8@502,563: Very common
+L8@452,582: The classic one is sexist*
+L8@520,601: Ideological
+L8@482,438: Not very common
+L8@446,457: Typical of single parents or | parents too absorbed in work
+L8@114,503: Medium frequency | 4-6 times a year
+L8@114,450: Occasional
+L8@114,401: Rarely
+L10@489,549: PRECONCEPTIONS
+L10@114,437: REWARD
+L10@114,389: EDUCATION
+L10@261,666: SELECTION FACTORS
+L10@198,614: GOOD
+L10@382,614: BAD*
+L10@81,130: LARGE-SCALE RETAIL
+L10@155,32: SPECIALIST SHOPS
+L10@424,238: CHARITY AND FAMILY
+L10@282,774: REQUEST
+L10@104,774: VALUE FOR MONEY
+L10@435,774: QUALITY
+L8@258,787: Influenced by the child's | wishes
+L8@78,787: Material ∣ Type ∣ Lifespan ∣ Budget | Reputation ∣ Size ∣ Incentive
+L8@371,787: Play ∣ Visible ∣ Safety ∣ Environmental
+L8@113,249: Newsstands, market stalls
+L8@70,268: Low-cost toys bought | very frequently | monthly/weekly
+L8@101,145: Toys r' US, Wal-Mart, | ToysCenter
+L8@94,174: Toys of varying lifespans | and brands
+L8@93,203: Occasional purchases and specific events
+L8@188,47: Wide range
+L8@170,66: Specialist staff who | help with purchases
+L8@182,95: Place for assessment and | family strolls
+L8@413,136: E-bay, Freecycle, Amazon
+L8@413,156: Planned purchase
+L8@413,175: Small toys
+L8@413,204: Used by few
+L8@413,223: Risk of fakes
+L8@349,83: Very common attitude
+L8@349,102: Trust in the source
+L8@424,253: Religious institutions, hospitals, | volunteer groups
+L8@424,281: Hard to access
+L8@424,301: They raise suspicion
+L8@424,320: Keeps dangerous toys | in circulation
+
+## p67
+H2@293,812: 70
+H1@36,61: DISPOSAL
+Q@36,122: "Our greatest challenge is always getting those products out of people's homes and out of circulation." *1 Scott Wolfson*2 on the Toys r' US trade-in programme
+P@36,208: Disposal happens through three mechanisms:
+H2@36,235: CONSERVATION
+P@36,264: Common behaviour, encouraged by users not understanding the other ways of disposal and by their emotional attachment to the product.
+H2@36,322: EXCHANGE/GIFT/RESALE
+P@36,351: It should be stressed that selling second-hand, like giving away, regardless of the channel, does extend a toy's life but also keeps dangerous products in circulation. The problem was tackled by the world's largest chain of toy and children's product stores, Toys r' US. From 28 August to 20 September 2009, customers could bring a used product to any Toys r' US store in the United States and get 20% off a new one*3. Toys were not included in the programme. However, across North America it is fairly common to find events of this kind organised by schools and private organisations. Very common are those in which toy weapons are handed in in exchange for other products*4, run by organisations such as the now defunct <i>"The Lion & Lamb Project" </i>, which claim that this type of product harms a person's development (a claim never proven).
+H2@36,594: WASTE
+P@36,622: Toys end up as waste in essentially two ways. In the first, parents do not know what materials the product is made of or how to take it apart to separate what is recyclable from what is not, so it ends up in mixed waste. In the second, parents know the type of material and how to dispose of the waste, so the product is disposed of correctly. The latter situation is not very common: you only need to walk around city streets and look at how many children's products are left out on the street, waiting for someone who needs them to pick them up or for the municipal waste service to take them away.
+L8@376,662: *1 "Toys R Us' trade-in offer triggered by safety recalls" Los Angeles Times 26-08-09 by Andrea Chang
+L8@376,701: *2 Director of Public Affairs at the US Consumer Product Safety Commission
+L8@376,739: *3 "Cash for Cribs? Toys r' Us Offers <i>Trade-Ins"</i> Businessweek 27-08-'09 by Christopher Palmeri
+L8@376,777: *4 "Students in Fruitvale trade toy weapons for books, pencils" Oakland Tribune 7-12-'02 by Alex Katz
+
+## p68
+H2@293,812: 71
+H3@362,197: CHANNELS
+L10@296,96: INTERNET
+L10@243,143: SECOND-HAND SHOPS
+L10@144,224: ENCOURAGING | FACTORS
+L10@361,64: FAMILY | HAND-ME-DOWNS
+L10@437,94: CHARITY
+L8@437,35: Hard to access
+L8@437,54: Collection points | almost non-existent
+L8@437,83: Volunteer groups and hospitals
+L8@57,239: Very common
+L8@94,177: Emotional bond
+L8@205,168: Not understanding | other ways | of disposal
+L8@155,670: Especially for | multi-material | and wooden toys
+L8@286,707: Rarely
+L8@356,673: The product is left | next to the waste bins
+L8@460,170: Returned in exchange | for benefits
+L8@460,199: Dangerous products withdrawn from the market
+L10@460,144: TRADE-IN | PROGRAMMES*
+L10@154,659: MIXED WASTE
+L10@268,695: SEPARATE COLLECTION
+L8@425,729: Picked up by someone | who needs it
+L10@378,661: ABANDONMENT
+H3@87,283: KEEPING
+H3@453,243: EXCHANGE | GIFT | RESALE
+H3@276,605: WASTE
+
+## p70
+H1@231,538: CHILDREN
+
+## p71
+H1@36,60: STAGES OF DEVELOPMENT
+H2@293,812: 74
+P@36,240: For the analysis of developmental stages we refer to the Swiss psychologist and epistemologist Jean Piaget, describing only his fundamental theories on child development. The analysis does not aim at a complete account of developmental theories, but rather at a simplification that helps us understand the general stages a child goes through and the appropriate use of toys at each. While reading, keep in mind that the studies were carried out on samples from Western culture and identify general ages at which certain stages of development occur. These vary with cultural background, social class and other variables linked to the child's environment, sometimes bringing some stages forward and sometimes delaying them. These indications are therefore not absolute: they must be interpreted, explored further and checked as the context in which the child lives changes.
+H2@36,217: DESCRIPTION OF THE AIMS
+Q@36,122: "The principal goal of education is to create men who are capable of doing new things, not simply of repeating what other generations have done - men who are creative, inventive and discoverers" Jean Piaget
+
+## p72
+H3@71,203: SENSORIMOTOR
+H3@104,289: 0-2 YEARS
+H3@446,289: 2-7 YEARS
+H3@268,695: 7-12 YEARS
+H3@412,203: PRE-OPERATIONAL
+H3@215,615: CONCRETE OPERATIONS
+H2@293,812: 75
+
+## p73
+P@36,208: The types of play described here are those listed in the guide <i>"Which toy for which child"</i> no. 285-286, published by the Consumer Product Safety Commission (CPSC), on the types of commercial toy suited to each developmental age. We do not dwell on play in depth, because our attention is on the design, production, distribution and disposal of the toy as an industrial product. Still, it is useful to know the types of play into which the categories of toys fall, so that we have a tool for identifying the design goal and avoid producing toys that do not fit any type of play. In any case, it is important to let children manage their own play and choose their own toys, so that they are free to express their personality. Parents are guides, advisers and supervisors, but it is the child who must be able to choose their own interests.
+Q@36,122: When I was a little girl, all I needed were some bed sheets and the olive trees we had in the countryside. I hung the sheets from the branches and pretended they were horses. Paola, storyteller and puppeteer for children
+H2@36,524: MANIPULATION
+P@36,543: Construction Puzzles and brain teasers Outdoor (toys that use sand, wind and natural elements in general)
+H2@36,604: PRETEND
+P@36,622: Dolls and plush toys | Action toys | Pretend play | Catapults | Vehicles
+H2@36,697: CREATIVE
+P@36,716: Musical | Arts & Crafts
+H2@36,748: EDUCATIONAL
+P@36,766: Board games | Educational | Science
+H2@36,447: ACTIVITY
+P@36,466: Vehicles (a category in which we also include push and pull toys) Cycles and ride-ons Outdoor (linked to physical activity) Catapults and flying toys
+H2@293,812: 76
+H1@36,44: PLAY
+H3@36,87: TYPES
+
+## p74
+L8@254,180: Vehicles (push and pull)
+L8@273,199: Cycles and ride-ons
+L8@291,218: Outdoor
+L8@57,356: Construction
+L8@57,376: Puzzles and brain teasers
+L8@57,395: Outdoor (elements)
+L8@128,596: Dolls and plush toys
+L8@128,615: Action toys
+L8@128,634: Pretend play
+L8@128,653: catapults
+L8@128,673: Vehicles
+L8@457,596: Musical
+L8@437,615: Arts & Crafts
+L8@515,356: Board games
+L8@508,376: Educational
+L8@506,395: Science
+H2@293,812: 77
+H3@57,336: MANIPULATION
+H3@127,574: PRETEND
+H3@414,574: CREATIVE
+H3@486,336: LEARNS
+H3@273,159: ACTIVITY
+
+## p75
+H2@293,812: 78
+H1@36,45: 0-2 YEARS
+H3@36,87: THE SENSORIMOTOR STAGE
+P@36,208: In this stage the child develops an understanding of the world through sensory and material experience, moving from a reflex stage to one of symbolic thought. The child is particularly attracted by bright colours, contrasts, simple shapes and sounds
+H2@36,281: 0–6 MONTHS
+P@36,309: Simple reflexes develop during the first six weeks of life; after this period, reflex actions such as grasping become voluntary, leading to a second phase known as "first habits and primary circular reactions", characterised by the repetition of pleasant actions such as bringing the feet to the mouth<i>. </i> This phase ends at around four months. It is followed by the "secondary circular reactions" phase, which ends at around eight months and makes children increasingly interested in objects, repeating actions that are interesting and give pleasure. Towards the end of this period teething also begins, and the child starts to sit with support, crawls and tells strangers from family.
+H2@36,481: 7-12 months
+P@36,509: Logical thought emerges, along with the distinction between intentions and results, which the child will soon begin to coordinate. At this stage the child throws, presses levers, pushes, rolls and much more, all linked to the concept of action and reaction. The child also starts pointing at objects and trying to name them, pulls up to stand and may begin to walk holding on to people and things.
+H2@36,608: 12-24 months
+P@36,637: In the six months after the first year we can identify the so-called "tertiary circular reactions" phase, characterised by the emergence of curiosity and the search for novelty. The child becomes interested in the properties of objects and how they respond to manipulation. From then until about 24 months comes <i>"internalisation of schemes"</i>: the child shows the ability to use symbols, creativity emerges, and the child understands that objects exist beyond their immediate perception of them. In this phase the child may also start kicking large balls, grouping objects, imitating behaviour and showing preferences for certain toys.
+
+## p76
+H2@293,812: 79
+L10@56,201: DEVELOPMENT | OF SIMPLE | REFLEXES
+L10@202,208: OTHER
+L10@372,653: OTHER
+L10@527,357: OTHER
+L10@473,201: COORDINATION | OF CIRCULAR | REACTIONS
+L10@407,201: EMERGENCE | OF LOGICAL | THOUGHT
+L10@165,138: DEVELOPMENT | OF CIRCULAR | REACTIONS
+L8@165,37: Repeats pleasant and | interesting actions | (moves, bangs, kicks, | puts in mouth)
+L8@165,85: Grasps voluntarily
+L8@202,220: Starts to sit with | support
+L8@202,248: Tells strangers from | family
+L8@202,277: Crawls
+L8@202,296: Teething begins
+L8@463,597: Kicks balls
+L8@423,617: Starts grouping
+L8@456,636: First imitations
+L8@446,655: Shows preferences
+L8@496,369: Sits unaided
+L8@458,388: Starts pulling up | to stand
+L8@478,417: Walks holding on
+L8@458,436: Points at objects, trying to name them
+L8@432,61: Presses levers
+L8@421,81: Opens and closes
+L8@416,100: Makes things pop up
+L8@450,119: Pushes
+L8@444,138: Rolls
+L8@531,71: Throws
+L8@498,90: Empties and fills
+L8@530,119: Shakes
+L8@532,138: Bites
+L8@287,150: Distinguishes intentions | from results
+L8@68,64: Touches
+L8@68,83: Looks
+L8@68,102: Listens
+L8@68,121: Tastes
+L8@68,140: Squeezes
+L8@131,667: Interested in the properties | of objects and how they | react to manipulation
+L8@212,755: Uses symbols
+L8@164,774: Small pseudo-experiments | to achieve results
+L10@134,654: DEVELOPMENT OF CURIOSITY
+L10@216,728: EMERGENCE | OF CREATIVITY
+L10@331,691: UNDERSTANDING | THAT ABSENT | OBJECTS | EXIST
+H3@102,281: 0–6 MONTHS
+H3@264,617: 12-24 MONTHS
+H3@446,281: 7-12 MONTHS
+
+## p77
+H2@293,812: 80
+H1@36,45: 0-2 YEARS
+H3@36,87: SUITABLE TOYS BY TYPE OF PLAY
+H2@36,207: ANALYSIS
+P@36,236: It is easy to see that the toys suited to children at this stage are mainly linked to manipulative play. This is the age at which children touch, kick, throw, tear and much more, trying to understand how the objects around them are made, how they work and how they can be transformed. They do not understand what is a toy and what is not; it is we adults who categorise these products. This is because the first mechanisms of categorisation and of emotional attachment to products emerge between the end of this stage and the beginning of the pre-operational stage, which we will analyse shortly. We must therefore assess whether the products we design are really necessary for the child.
+P@36,423: A qualitative assessment, especially of safety, is also essential. The risks children run when using these products are high, so careful supervision during play is needed.
+P@36,495: As for the eco-sustainability of toys for this age, the intrinsic simplicity of these products gives an easy and solid foothold for sustainable design in terms of ease of recycling, replacement of components, materials used and the mechanisms involved in using the toy. Just as it would make no sense to give a child a product in colours other than those they are interested in and can perceive, it would make equally little sense to produce a toy with elaborate electronic light and sound systems, because this goes beyond the abilities of this stage of development.
+L8@403,768: N.B. | Toys suitable for older | ages also include | those of earlier ages
+
+## p78
+H2@293,812: 81
+L8@146,155: Squeezable toys
+L8@146,174: Graspable and hanging toys
+L8@146,194: Balls < 44 mm Ø
+L8@146,213: Simple construction toys
+L8@276,612: Puzzles 3-5 pcs
+L8@276,631: Pop-up
+L8@276,650: Activity boxes with | play-pen
+L8@146,240: Dolls and plush toys, | easy to drag, | simple shapes
+L8@276,692: Push and pull toys | with string
+L8@276,721: Cycles and ride-ons without | pedals
+L8@276,749: Climbing toys and tunnels
+L8@146,289: Simple rattles
+L8@421,293: Floating toys
+L8@397,252: Push and pull toys | without handle
+L8@390,185: Pre-puzzles max 3 pcs
+L8@381,204: Activity boxes and cubes
+L8@433,223: Stacking toys
+H3@137,119: 0–6 MONTHS
+L10@146,140: MANIPULATION
+L10@276,597: MANIPULATION
+L10@386,170: MANIPULATION
+L10@146,227: PRETEND
+L10@276,679: PRETEND
+L10@427,239: ACTIVITY
+L10@146,276: CREATIVE
+L10@422,279: PRETEND
+H3@267,573: 12-24 MONTHS
+H3@400,148: 7-12 MONTHS
+
+## p79
+H2@293,812: 82
+H1@36,45: 0-2 YEARS
+H3@36,87: RELATIONSHIP WITH THE TOY
+H2@36,206: ANALYSIS
+P@36,229: Information about the existence of a commercial product does not reach children until they come into physical contact with the toy. Here too, they cannot tell the difference between a new product, a used one, or one that is more or less advertised. As we have said, children are mainly attracted by objects that make sounds and can be touched and handled. The product's appearance is fundamental here: children are attracted by simple shapes and bright colours. This stage is still far too early for communication about sustainability.
+P@36,387: The same applies to self-production. Although there is already a natural tendency to turn one's surroundings into a tool for play and discovery, children still lack the logical, categorising and concentration skills that self-production requires.
+P@36,469: Toys are acquired through parents and other close people. The problem here comes from their difficulty in judging how many toys are appropriate to give to children, turning living spaces into storerooms of forgotten toys.
+P@36,541: As for disposal, these attitudes are still a long way off, because logical reasoning only begins halfway through the sensorimotor stage, and because children find it hard to understand that things and people exist beyond the moment of interaction.
+
+## p80
+H2@293,812: 83
+H3@421,253: ACQUISITION
+H3@79,253: INFORMATION
+H3@68,617: SELF-PRODUCTION
+H3@436,617: DISPOSAL
+L8@212,134: The child perceives anything | as a possible tool | for play
+L8@57,684: Still a distant | concept
+L8@392,119: Parents | and other close people
+L8@401,683: No attitudes towards | disposal | exist yet
+L8@138,93: Simple, linked to | interest in bright colours, | sounds and manipulation
+L8@233,219: There can be no real information channel
+L8@208,684: Any object | can become a | tool for play
+
+## p81
+H2@293,812: 84
+H1@36,45: 2-7 years
+H3@36,87: THE PRE-OPERATIONAL STAGE AND SUITABLE TOYS
+H2@36,197: CHARACTERISTICS
+P@36,220: Between two and seven the child goes through many cognitive changes. Children show a strongly egocentric personality and find it hard to take another person's point of view*. Another interesting characteristic is animism: the child believes that inanimate objects are alive, which goes hand in hand with believing in magical figures (Father Christmas) and in magic. From a cognitive point of view we can identify two functions:
+H2@36,333: SYMBOLIC FUNCTIONS
+P@36,356: The child learns to represent things that are not present, imitates behaviour properly and, at the start of this stage, may begin to use language
+H2@36,414: INTUITIVE THOUGHT
+P@36,436: The child shows well-developed curiosity and asks a lot of questions. Constantly asking for explanations is common: "Why?" and "What is it?" are two typical expressions of this phase. Children also find it hard to retain information (conservation), especially in the first part of this stage, and their attention is highly selective. They know that they know something without understanding where that knowledge comes from.
+H2@36,553: SUITABLE TOYS
+P@36,575: Looking at the toys suited to this stage, it is easy to see how at two and three children enter a world of objects to handle, explore, interact with and learn from. The pre-operational stage is the age at which children come into contact with action figures, science toys and finger paints. I always remember with great tenderness and amusement an evening some years ago when my five-year-old cousin asked me to paint with him; then his eight-year-old brother joined in, and the three of us randomly threw paint onto the paper until everything mixed together into a sheet that had turned dark brown and was dripping paint everywhere. This shows how important it is that the toys we give children do not force them into predetermined patterns of play. It is often much more important for children to be encouraged to express their personality and to face logical problems through play, because in the end these are what help them develop their abilities more fully.
+L8@387,787: * Piaget's three mountains experiment
+
+## p82
+H2@293,812: 85
+H3@237,258: CHARACTERISTICS
+H3@230,550: SUITABLE TOYS
+L10@98,224: LEARNS TO REPRESENT
+L10@266,159: EGOCENTRISM
+L10@380,224: ANIMISM AND BELIEF IN MAGIC
+L10@138,150: CONCENTRATION
+L10@380,150: INTUITION
+L8@254,138: Finds it hard to take | others' points of view
+L8@98,238: Can represent | things that are not present
+L8@98,267: Imitation
+L8@98,286: First use of | language
+L8@464,238: Believes inanimate | objects are alive
+L8@442,267: Easily impressed by conjuring tricks
+L8@380,110: They know that | they know something | without understanding | where it comes from
+L8@112,72: Difficulty retaining | information | (numbers, quantities, materials, | etc.)
+L8@126,120: One-directional | (only on one feature | over the others)
+L8@125,563: Pretend play
+L8@219,715: Action figures
+L8@219,734: Soft, realistic-looking | dolls
+L8@219,763: For war games
+L8@451,662: Magic
+L8@304,715: Crayons and paints
+L8@304,734: Modelling clay and similar
+L8@105,592: Climbing toys
+L8@132,611: Vehicles
+L8@219,794: Cards
+L8@451,692: Sewing and weaving
+L8@451,711: Art toys
+L8@451,742: Complex construction toys
+L8@304,767: Science and nature
+L8@75,640: Abacuses and simple | maths toys
+L8@95,677: Musical toys and first | real instruments
+L8@100,717: Puzzles 6-12 pcs
+L8@99,736: Large pegs
+L8@119,755: Magnetic toys
+L8@86,774: Construction pieces +5 cm
+L10@111,548: PRETEND
+L10@219,702: PRETEND
+L10@451,649: PRETEND
+L10@304,702: CREATIVE
+L10@116,577: ACTIVITY
+L10@219,779: LEARNING
+L10@451,677: CREATIVE
+L10@451,727: ACTIVITY
+L10@304,752: LEARNING
+L10@108,625: LEARNING
+L10@109,662: CREATIVE
+L10@75,701: MANIPULATION
+H3@97,526: 2-3 YEARS
+H3@211,681: 3-5 YEARS
+H3@443,628: 6-8 YEARS
+
+## p83
+H2@293,812: 86
+H1@36,45: 7-12 years
+H3@36,87: THE CONCRETE OPERATIONAL STAGE AND SUITABLE TOYS
+H2@36,222: CHARACTERISTICS
+P@36,246: The child has now fully developed the appropriate use of logic, grouping things in an orderly, rational way by colour, size, quality and type, so as to form sets that they can name and identify as such. An interesting characteristic of this phase is <i>decentration</i>: the child's logical ability to identify different aspects of a problem in order to solve it. Just as effectively, the child understands that objects and numbers can be changed. This characteristic is called <i>reversibility </i>and is fundamental for checking actions performed and for going back logically to the start of the processes and actions the child carries out.
+P@36,419: Disenchantment also sets in during this phase. Sooner or later, the child stops believing in magic and the figures associated with it, such as Father Christmas and the Tooth Fairy (or the little mouse, depending on the culture – this happens around the time the child stops losing milk teeth, at about 10).
+P@36,505: Egocentrism fades: as well as becoming able to take other people's points of view, the child spontaneously forms social groups, sometimes with hierarchies. Children compare their abilities and learn to lose and win. The head teacher of one of the schools interviewed described outdoor play as the best suited to this behaviour: in the school playground, a favourite or new toy is singled out, and every child tries to get hold of it through physical challenges that show off their abilities.
+H2@36,648: CHARACTERISTICS
+P@36,672: This is the key phase of development as far as the use of toys is concerned. The child can now use any kind of tool and toy, even complex ones.
+
+## p84
+H2@293,812: 87
+H3@236,218: CHARACTERISTICS
+H3@230,597: SUITABLE TOYS
+L10@175,171: TAXONOMY
+L10@194,83: ADVANCED LOGIC
+L10@373,176: DISENCHANTMENT
+L10@332,56: SOCIABILITY
+L8@156,99: Orders information and actions to | achieve a specific result
+L8@165,128: Can retrace steps | already taken
+L8@117,186: Groups in an orderly, | rational way, | classifying and creating sets
+L8@373,191: No longer believes in magic and associated figures such as Father Christmas
+L8@332,71: No longer egocentric
+L8@332,90: Forms social groups and splits | into boys and girls
+L8@332,119: Comparison
+L8@332,138: Learns to win and lose
+L8@188,669: With password
+L8@168,688: Models, including science models
+L8@371,666: Bicycles
+L8@371,685: Battery-powered karts
+L8@371,705: Complex climbing frames
+L8@371,732: Puzzles 2000 pcs and 3D
+L8@371,751: Tangram
+L8@371,770: Mazes
+L8@371,796: Chess
+L8@187,725: Water guns
+L8@208,754: Strategy
+L8@215,773: Board games
+L10@198,655: PRETEND
+L10@203,710: ACTIVITY
+L10@188,739: EDUCATIONAL
+H3@184,633: 6-8 YEARS
+L10@371,653: ACTIVITY
+L10@371,719: MANIPULATION
+L10@371,784: EDUCATIONAL
+H3@363,632: 9-12 YEARS
+
+## p85
+H2@293,812: 88
+H1@36,45: 2-12 years
+H3@36,87: RELATIONSHIP WITH THE TOY
+Q@36,122: "Playing means being in the process, not using a finished product, a perfect, completed object." The role of toys in the Waldorf method
+H2@36,198: INFORMATION
+P@36,220: As we have said, at this stage the child has a very wide world of products available. This is clearly a particularly tempting opportunity for companies, which use the mass media to set in motion the creation of the child's desires. Television and comics in particular are two powerful channels in this respect: through TV series and advertising they create worlds that children firmly believe in, which then lead them to ask their parents for the associated toys. "20 years ago Mark Taylor drew He-Man, Master of the Universe, and took it to Mattel... it became a cartoon, a comic", says Deborah Ryan, "unfortunately it doesn't work like that any more... usually (creation) starts with the launch of a new TV programme, a film..."*. This shows how the toy has changed from a tool for play into a container for a designed imaginary world, oriented towards sales rather than individual development, within which the child's imagination is confined to certain patterns. Toys of this kind are usually seasonal, subject to changing fashions, and children tire of them easily. This mechanism is helped by creating highly emotional areas in shops: through brand imagery and scent (often in packaging and products), spaces are created that are deeply engaging for both children and parents.
+H2@36,550: ACQUISITION AND DISPOSAL
+P@36,572: In both stages these factors are linked through the concept of exchange. This mainly involves collectable toys such as stickers, cards or the more traditional marbles. This kind of behaviour should be encouraged, both to teach children to lose and win and to extend the product's life. Moreover, children of this age have no concept of waste: everything is kept and reused, assuming the toy is age-appropriate*.
+H2@36,700: SELF-PRODUCTION
+P@36,723: Self-production appears at the beginning of the pre-operational stage and fades as the concrete operational stage draws to a close. This does not seem to affect girls, however, who continue to use both self-made toys and toys designed for making things (sewing, beads, etc.). The latter continues even after the end of the concrete operational stage.
+L8@378,643: *1 "The serious business of designing <i>toys" </i>Interview of 18-12-2007 with Frances Anderton for "KCRW Design and Architecture"
+L8@378,691: *2 If it were not, the child would very probably reject it naturally, not understanding how it works. Toys like this are usually put aside and never considered again by the child, because they lose their interest. “CHE GIOCO GLI COMPRO? Una guida per scegliere fra mille proposte”. GIULIA SETTIMO. RED EDIZIONI, Milan 2010
+
+## p86
+H2@293,812: 89
+L10@57,82: MASS MEDIA
+L10@153,40: FRIENDS
+L10@207,108: DISTRIBUTORS
+L10@404,140: GIFTS
+L10@513,140: EXCHANGE
+L10@215,199: FAMILY
+L10@405,674: EXCHANGE
+L10@57,674: PRE-OPERATIONAL | STAGE
+L10@193,674: CONCRETE OPERATIONAL | STAGE
+L10@472,674: KEEPING
+L8@57,95: Creation of imaginary | worlds linked to | the product
+L8@57,133: Commercial | communication
+L8@153,54: Fashionable | toy
+L8@153,83: Linked to | belonging | to the group
+L8@207,121: Product image
+L8@207,140: Scents
+L8@207,160: Evocative settings
+L8@207,179: Strategic display
+L8@215,210: Discovered | after receiving | a gift
+L8@57,701: Starts making | their own tools to | reach specific | goals in play
+L8@193,701: Gradual loss of | interest in self- | production in favour | of technology (less | common in girls)
+H3@421,253: ACQUISITION
+H3@79,253: INFORMATION
+H3@79,615: SELF-PRODUCTION
+H3@425,620: DISPOSAL
+
+## p87
+H2@293,812: 90
+
+## p88
+H2@293,812: 91
+H1@197,538: TEACHERS
+H3@276,580: SCHOOL
+
+## p89
+H2@293,812: 92
+H1@36,61: INFORMATION
+H2@36,207: EXISTENCE
+P@36,230: Information about a toy's existence comes mainly from the children themselves, who now take care of supplying their school with the toys it needs, or at least this is what happens in Italian public schools. Where there is some budget for buying tools for learning through play, schools find out about the products they need by leafing through suppliers' catalogues or, less often and mainly in private schools, directly in specialist shops.
+H2@36,358: SAFETY
+P@36,380: The dynamics here are the same as those described earlier for parents, but the level of attention to toy safety is higher. Teachers have a vague notion of the existence of EN-71 and of the problem of counterfeiting.
+H2@36,465: ENVIRONMENTAL
+P@36,487: What seems to be missing, on the other hand, is adequate knowledge of environmental sustainability and certifications, or at least an easy, adequate tool for understanding a toy's impact. The interviews also revealed that the internet is completely unexplored as a source of information on these issues, probably because of the low level of computerisation in schools and the little awareness of these issues (except for recycling, which, however, is not consistently reflected in behaviour).
+H2@36,632: HAZARDS
+P@36,655: Information on this aspect is also completely absent; simple systems that teachers too can use are needed to ensure children's safety at school as well.
+
+## p90
+H2@293,812: 93
+H3@142,269: EXISTENCE
+H3@394,269: SAFETY
+H3@321,541: HAZARDS
+H3@125,541: ENVIRONMENTAL
+L10@95,327: CHILD
+L10@173,82: SHOP
+L10@89,206: MAGAZINES
+L10@423,119: APPEARANCE OF THE TOY
+L10@352,180: BRAND
+L10@483,336: CERTIFICATES
+L10@227,210: TELEVISION
+L10@408,664: TELEVISION
+L10@109,591: BRAND
+L10@321,606: WORD OF MOUTH
+L10@57,456: APPEARANCE OF THE TOY
+L10@479,556: MAGAZINES AND | INTERNET
+L10@171,678: INTERNET
+L10@200,590: CERTIFICATES
+L10@514,446: RECALLS
+L8@95,342: First point | of reference
+L8@57,468: Many products are labelled | eco-friendly just because | they have wooden parts or | a handcrafted look
+L8@170,691: An overlooked channel, but with | strong information potential
+L8@170,719: Many websites and | blogs deal with | sustainable toys | (see www.inhabitots.com)
+L8@200,603: Unknown to most; | understanding them | requires in-depth | knowledge of | environmental | organisations and issues
+L8@310,619: Usually parents. | A source that is not always | reliable, based on | preconceptions
+L8@381,678: In Europe it is limited to | reporting | toy seizures | and scandals
+L8@375,726: In the United States, | it also reports | recalls and the | steps consumers | should take
+L8@479,583: Few | magazines, but | fairly many | websites, deal | with these issues
+L8@411,460: Voluntary or external: the reference bodies are the European RAPEX and the US CPSC. While the latter is fairly well known in the US, in the EU RAPEX is unknown to most.
+L8@76,605: Little interest in | or knowledge of | brands linked to | environmental | sustainability
+L8@61,663: Not a deciding | factor in | purchasing
+L8@173,96: Not particularly | influential
+L8@173,125: Mainly | private schools
+L8@89,218: Suppliers' annual | catalogues
+L8@227,222: Of little influence, | especially for | educational toys
+L8@469,130: Provides a safety | guarantee that is | relied on | with judgement
+L8@352,193: Provides a safety | guarantee that is | relied on
+L8@460,349: They refer to the | CE or ASTM mark
+
+## p91
+H2@293,812: 94
+H1@36,61: ACQUISITION
+Q@36,122: "<<Good morning... I'd like to speak to the head teacher or one of the teachers in charge of choosing toys.>> <<Look, this is a primary school, we don't have toys>>" Short telephone interview with a school
+H2@36,207: HOW AND WHY
+P@36,230: The main way schools acquire toys is through donations. This is not a spontaneous attitude born of the intention to extend the product's life or of the pleasure of giving away personal belongings one no longer uses, but rather a necessity caused by the impoverishment of schools.
+P@36,316: Donations mainly concern public schools, but private schools cannot escape budget problems either. As a result, parents, and with them children, have no choice but to donate their used toys; this is also an advantage for families, who very often find themselves with too many products. The toys donated are often seasonal products, such as action figures and dolls, but also construction toys and, very rarely, educational toys.
+P@36,446: The other channels, such as suppliers, specialist shops and large-scale retail, account for a small share of purchases, which rises and falls depending on how far the school uses toys as educational tools. These schools mainly buy products that come from their reference teaching system. In this category we find schools following the <i>Maria Montessori</i>* method, which are widespread worldwide and see the play tool as the way to bring discipline to the child.
+P@36,575: In any case, when toys are acquired through channels other than donation, two factors influence the choice: value for money and product quality. The reasons for buying are mainly linked to education and sometimes, mostly in private schools, to rewarding children and to birthday parties. These are, however, small toys (a factor closely linked to cost), often bought at non-specialist points of sale such as newsstands.
+L8@402,787: *For further reading see | the Montessori teaching method
+
+## p92
+H2@293,812: 95
+H3@279,268: CHANNELS
+H3@274,538: REASONS
+L10@372,189: SUPPLIERS
+L10@329,147: SPECIALIST SHOPS AND LARGE-SCALE RETAIL
+L10@161,105: NON-SPECIALIST DISTRIBUTORS
+L10@213,189: DONATION
+L10@409,684: VALUE FOR MONEY
+H3@428,548: SELECTION
+L10@436,565: FACTORS
+L10@439,782: QUALITY
+L8@375,796: Play ∣ Visible ∣ Safety ∣ Environmental
+L10@163,715: PARTIES
+L8@149,728: Rarely
+L8@114,747: Mainly | in private schools
+L8@145,656: Occasional
+L8@114,675: Mainly | in private schools
+L8@150,575: Main
+L10@155,643: REWARD
+L10@133,562: EDUCATION
+L8@383,698: Material ∣ Type ∣ Lifespan ∣ Budget
+L8@329,159: Rarely used
+L8@203,115: Occasionally for | rewards and parties
+L8@219,144: Mainly | private schools
+L8@149,201: Fundamental and | main channel
+L8@372,200: Rarely used
+L8@372,220: Important for schools | that base their teaching | on toys
+
+## p93
+H2@293,812: 96
+H1@36,61: DISPOSAL
+H2@36,207: HOW IT HAPPENS
+P@36,230: The ways schools dispose of toys essentially go in two directions. Given the economic difficulties of schools, already discussed at length, the toys they own are passed on within the school from class to class until they break. When this happens, and where possible, they are put in separate-collection bins. This is a critical point for reintroducing end-of-life products into the reprocessing cycle. Schools have very few of the tools needed for waste management; the service is also inconsistent and very often focuses mainly on collecting paper, and there is currently no programme for fully recovering toys. Creating a recovery system for these products would not only let schools get rid of toys that can no longer be used, but would also provide a point of reference for parents who need to get rid of broken or unused toys.
+
+## p94
+H2@293,812: 97
+H3@263,227: PASSING ON
+H3@276,592: WASTE
+L10@230,140: PASSED ON WITHIN THE SCHOOL FROM CLASS TO CLASS
+L8@156,657: Especially for | multi-material | and wooden toys
+L8@373,657: Only for paper | and, where possible, | easily separable | plastic
+L8@373,705: Lack of adequate | separate-collection | tools
+L10@155,645: MIXED WASTE
+L10@373,645: SEPARATE COLLECTION
+
+## p95
+H2@293,812: 98
+
+## p96
+H2@293,812: 99
+H1@231,540: QUALITY
+H3@436,208: TOY | SAFETY
+H3@472,98: PLAY AND | VISIBLE
+H3@460,317: ENVIRONMENTAL
+
+## p97
+H2@293,812: 100
+H2@36,235: THE ANALYSIS
+P@36,263: <i>Play </i>and <i>visible</i> quality are not quantifiable aspects of the product but variables linked to the user's perception, arising from the interaction between the user and the product. The other two, <i>toy safety</i> and <i>environmental</i> quality, unlike the first, can be referred to measurable, verifiable parameters and can be mandatory or voluntary.
+H2@36,362: PLAY
+P@36,391: The simplest and most effective way to check play quality is through use. The way our shops are organised does not encourage consumers to check this; on the contrary, touching products is often forbidden for various reasons. This forces users into a partially informed purchase, based mainly on their idea of the product and its looks. As a result, users risk, as often happens, buying products they do not really want, that quickly lose their meaning, or that are not even suited to the child's stage of development, followed by difficulty disposing of them, so they are kept indefinitely until someone works out what to do with them.
+H2@36,575: VISIBLE
+P@36,603: It can be divided into appearance, brand and material. The first leads the buyer to assess potential dangers arising from the interaction between child and product. The second depends on how well known the brand is and/or on the brand image that the toy, together with commercial communication, conveys to the user. This leads consumers to make inferences about the product's safety, status, lifespan, educational value, environmental characteristics, etc. Judging a product by the quality associated with the brand leads to preconceptions that may well be useful for marketing strategies, but are of little use for informed purchasing. The third is mainly linked to the idea of how long the toy will last and to conveying certain values to children.
+H1@36,61: QUALITY
+Q@36,129: "We spent hours trying to work out how it worked; we read and reread the instruction leaflet. In the end we got fed up and put it aside. It's still there under the TV cabinet, never used" Pasquale, father of a 10-year-old girl*
+L8@433,796: * Interview of 08-04-'10
+
+## p98
+H2@293,812: 101
+H3@82,617: TOY | SAFETY
+H3@416,619: ENVIRONMENTAL
+H3@166,242: PLAY
+H3@415,251: VISIBLE
+L10@77,208: EMOTION
+L10@430,65: BRAND
+L10@386,678: BRAND
+L10@59,113: SOCIALISING POWER
+L10@365,144: APPEARANCE
+L10@439,700: ECO-LABEL
+L10@227,132: PEDAGOGY
+L10@482,156: MATERIAL
+L10@494,678: ECO-RATING
+L10@266,210: LIFESPAN
+L8@70,223: Fun, | affection, anger, | competition, | etc.
+L8@65,271: Determined | through use
+L8@63,300: Through the idea | one has of | the product
+L8@79,127: Determined through | use
+L8@68,156: At present often | determined by the idea | one has of the product
+L8@227,145: Determined by the first | impression, which is then | confirmed through use of the | product
+L8@415,78: Creates | preconceptions | that can | hinder informed | purchasing
+L8@347,158: Fundamental | for understanding | whether there may | be a risk of | injury to the | child
+L8@461,170: Mainly | related to | understanding | how durable the | toy is
+L8@266,223: Determined by the | first impression, which | is then confirmed | or not through | use of the product
+L10@77,700: PRIMARY | OR MANDATORY | CERTIFICATES
+L10@195,700: SECONDARY | OR VOLUNTARY | CERTIFICATES
+
+## p99
+L9@395,463: fig.1
+L9@395,564: fig.2
+H2@293,812: 102
+H2@36,259: CERTIFICATES
+P@36,287: There are two main international standards bodies: ASTM (American Society for Testing and Materials) and ISO (International Organization for Standardization). The toy standards are ASTM F963-08 and ISO 8124, the latter represented in Italy by the EN 71 standard. Their purpose is to set safety regimes that prevent common hazards such as strangulation, choking, poisoning, injury, flammability and the many other dangers that can arise when using products.
+P@36,417: In Italy, certification is approved by the Istituto Italiano Sicurezza dei Giocattoli (Italian Institute for Toy Safety), which, once the product's compliance has been proven, issues the certification number and gives the company permission to use the CE logo (designed by Arthur Eisenmenger) and the Giocattoli Sicuri (Safe Toys) logo. The need for this second, optional mark on the product packaging arises from how easily the CE mark can be counterfeited (fig.1). The textbook case is the dispute between the China Export mark (fig.2) and the European certification. The two logos are essentially identical, so much so that an untrained eye cannot tell the difference. Not noticing it, users buy the product thinking it is safe, when it may not actually be.
+P@36,604: This gives rise to a potentially endless series of marks created by official national certification bodies, causing problems for users in interpreting packaging: apparently they must not only be trained to recognise the difference between CE and China Export, but must also be able to interpret the material logo, the recycling logo, any eco-labels, the WEEE directive logo, and so on. It follows that the answer to toy safety, or consumer protection in general, cannot be the creation of yet more marks declaring safety. Communication in this respect, and as we shall see in sustainability too, must be single and unambiguous.
+H1@36,62: SAFETY
+H3@36,104: OF THE TOY
+Q@36,129: "At present I can say that in Europe the standards are the most thorough and effective, even compared with the United States. The regulation on phthalates, for example, is so advanced that the United States is taking it as a model" Natale Consanni, interview for Toy Store
+L8@408,768: * Director General of the Istituto | Italiano Sicurezza dei Giocattoli
+L8@397,797: Toy Store Jan/Feb 2009 pp. 20-22
+
+## p100
+H2@293,812: 103
+H3@99,282: PRIMARY OR MANDATORY CERTIFICATES
+H3@212,588: SECONDARY OR VOLUNTARY CERTIFICATES
+L10@57,210: ASTM F963 - 08 | NORTH AMERICA
+L10@217,210: ISO 8124 | EUROPE (EN 71 Italy)
+L8@236,670: Set up by secondary national bodies, they certify that the toy complies with the standards in force
+L10@328,123: CAN BE CONFUSED | AND COUNTERFEITED
+L10@266,84: ISSUED BY | I.I.S.G.
+L10@426,468: WHICH ALSO GRANTS
+L10@96,34: SEMI-OPTIONAL PLACEMENT
+L8@155,112: Display of the | logo is mandatory
+L8@428,177: China Export | mark
+L8@436,480: authorisation to use | the Safe Toys mark as | further proof of safety
+L8@428,269: Real examples of | counterfeit | CE marks
+L8@115,49: The standard specifies its size but gives no indication of a standard position
+L8@149,739: Unknown to most, | they are easily | ignored by consumers
+L10@366,739: THEY CAN | CAUSE | CONFUSION
+
+## p101
+H2@293,812: 104
+P@36,235: Companies work in three areas concerning a product's environmental quality:
+H2@36,277: BRAND (NOT CERTIFIED)
+P@36,301: Linked mainly to a concept of communicated quality, this is the most popular approach, because it involves no certification costs and does not commit companies to real eco-sustainability of the product. We call it brand environmental quality, even though it cannot be assessed objectively, because it still stands for eco-sustainability, at least in users' eyes.
+H2@36,403: ECO-LABEL (CERTIFIED)
+P@36,427: Companies that choose this type of quality make a voluntary choice to update and sometimes innovate their production methods. However, eco-labels mainly address the materials of the product and pay little attention to Life Cycle Assessment. They are still little known, both among specialists in the sector and among users. Participating companies must pay an annual fee to the certification body, proportional to the product's estimated sales.
+H2@36,557: ECO-RATING (CERTIFIED)
+P@36,585: Eco-rating is an initiative from one of the many companies involved in scandals, including human rights scandals*2: <i>Walmart</i>. The campaign was launched on 16 July 2009 with the aim of creating an eco-database (in collaboration with the University of Arkansas and the University of Arizona) by 2014. It would contain companies' environmental impact values, obtained through a 15-question questionnaire on <i>"Energy and Climate, Material Efficiency, </i> Natural Resources, People and Community"*3. These would then be converted into an index and displayed on shelf labels next to the price, providing an objective tool for environmental assessment when buying.
+H1@36,61: ENVIRONMENTAL
+Q@36,129: "Walmart Stores Inc., the world's largest retailer, plans to demand that all its suppliers measure the environmental cost of making their products so Walmart can calculate and post an eco-rating for each item." Walmart press conference, 16-07-'09, New York *
+L8@420,708: *1 http://walmartstores.com/ | pressroom/news/9280.aspx
+L8@404,736: *2 "Walmart embroiled in child | <i>labour scandal"</i> Irish Independent | 2-11-'09 by Stephen Foley
+L8@394,775: *3 "At Wal-Mart, Labeling to Reflect <i>Green Intent</i>" New York Times 15-07-'09 by STEPHANIE ROSENBLOOM
+
+## p102
+H2@293,812: 105
+H3@382,256: ECO-LABEL
+H3@260,601: ECO-RATING
+L10@283,618: WALMART
+H3@111,320: BRAND
+L10@46,151: RARELY | BACKED | BY REAL | CERTIFICATION
+L8@154,194: The problem of | environmental simulacra
+L10@166,652: QUESTIONNAIRE
+L10@374,652: AIMS
+L10@84,680: THE 4 POINTS
+L8@162,785: 15 questions
+L10@76,261: MOST USED STRATEGY
+L10@258,134: MAINLY | ABOUT MATERIALS
+L8@254,158: They provide specific | values on the eco-sustainable | production of the | product from one | point of view
+L8@394,130: Known only | within the sector | and among users | sensitive to | environmental | issues
+L8@495,159: The cost of | certification is | proportional | to the product's | production volume
+L8@84,695: Energy and Climate
+L8@84,714: Material Efficiency
+L8@84,733: Natural Resources
+L8@84,752: People and Community
+L8@162,588: Aimed at companies
+L8@250,714: Creation of an | eco-database on | companies
+L8@350,737: Updating and | innovating sales | and production systems
+L8@470,714: Informing | users about the | environmental impact | of companies
+
+## p103
+H2@293,812: 106
+H2@36,247: ECO-LABELS
+P@36,275: Eco-labels are a fundamental tool for users to assess a product's eco-compatibility. As with safety certificates, there is a risk that communication through marks becomes cryptic and hard to remember, especially since the eco-sustainability symbols often change from one product category to another*1. We identify two main types in the toy field: primary, or toy-specific, and secondary, non-specific. The latter do not deal directly with toys as a product type but are more general. Among them we should mention FSC (Forest Stewardship Council) certification, which concerns the origin and production of wood and paper.
+H2@36,450: PRIMARY OR TOY-SPECIFIC
+P@36,478: Organisations have responded promptly to the need for new regulations on eco-sustainable toy production, but problems remain, mainly due to little interest in some fundamental principles of eco-design and a one-sided focus on the materials and additives used in production. There are six known eco-label programmes in the toy field. Three of these concern countries that are global hubs of low-cost production (Taiwan Green Mark, Czech Republic Eco-label and Hong Kong Eco-label), which provide no documentation either on public request*3 or on request from environmental certification organisations*4. Next come two standards still in development: <i>Ecologo™</i>, which would come into force in Canada (it would be the only eco-label in the toy field to require an LCA according to well-defined assessment criteria)*4, and the <i>"Australian Good Environmental Choice Standard" </i>, which appears to have been under stakeholder review since November 2007. The only toy standard currently available and in force is the Nordic Swan of the Scandinavian countries. It sets well-defined chemical values that products must meet in production, but it does not require a full LCA, makes no mention of SA8000 (corporate social responsibility), and asks for a description of the wood's supply chain but not of other materials.
+H1@36,61: ECO-LABEL
+Q@36,129: "Some ecolabels are regionally specific while others are global, and some have stricter criteria than others... There is a real need for improvement in transparency and accountability along with high quality information that's standardized and comparable worldwide." Trevor Bowden, co-founder of Big Room Inc. *1
+L8@367,653: *1 "Ecolabel Confusion Sorted Out on New <i>Website"</i> 1-07-'10, World Resources Institute www. wri.org
+L8@369,701: *2 www.ecolabelling.org/search/ apachesolr_search/?filters=type:ecolabel
+L8@362,729: *3 During the research, numerous e-mails were sent in order to analyse the standards; none received a reply
+L8@364,777: *4 "Ecologo™ Program Standard Development: Discussion Document TOYS" p. 5
+
+## p104
+H2@293,812: 107
+L10@145,311: NO INFORMATION RECEIVED
+L8@109,362: Taiwan | Green Mark
+L8@479,360: Canada | Ecologo
+L8@423,416: Australian | Environmental Choice
+L8@111,416: Czech Republic | Eco-label
+L8@111,471: Hong Kong | Green Label
+H3@284,69: SWAN
+L10@56,75: NORDIC ECOLABELLING PROGRAMME
+L8@76,96: Covers the Scandinavian countries and Iceland
+L8@113,116: CE certification required
+L8@66,135: Annual fee proportional to sales
+H3@386,30: REQUIREMENTS
+L8@386,57: Description of the flow chart
+L8@386,76: Suppliers specified
+L8@386,95: Recycling programme declared
+L8@386,114: Wood and wood products must be certified (FSC or equivalent), but this is not required for plastics and metals
+L8@386,153: Heavy metals must be below set values or absent
+L8@386,181: Phthalates, BPA and other mutagens must be absent
+L8@386,210: Fragrances are banned
+L10@281,180: IN FORCE
+L8@54,726: The number of eco-labels | today is extremely high
+L10@168,669: APPLICABLE TO TOYS BUT BELONGING TO OTHER PRODUCT CATEGORIES
+L8@303,724: Hard to | remember
+L8@264,764: Hard to | understand
+L8@120,765: Ignored by | consumers because | they know little about them
+L10@388,311: IN DEVELOPMENT
+L10@456,512: WORTH MENTIONING
+H3@234,247: PRIMARY, SPECIFIC
+L10@264,264: OF THE TOY
+L10@461,721: GLOBAL ORGANIC | TEXTILE STANDARD
+L8@379,754: Certifies that organic-fibre fabrics such as cotton are produced without GMOs or pesticides, respecting workers, the soil and much more.
+H3@250,582: SECONDARY, | NON-SPECIFIC
+L10@264,616: OF THE TOY
+L10@396,602: FOREST STEWARDSHIP COUNCIL
+L8@377,624: Certifies that paper and wood come from reprocessing and from certified forests with controlled felling
+
+## p106
+H1@75,538: META-DESIGN ASSESSMENT
+H3@176,580: TOY FOR CHILDREN AGED
+H1@229,598: 6-8 YEARS
+
+## p107
+H2@293,812: 110
+H1@36,61: IDENTIFICATION
+H3@36,104: CONTEXT AND PRODUCT
+H2@36,197: PROCESS
+P@36,216: Our target group is children aged 6 to 8. This age group was chosen because, based on what has been said about child development, it is the one most involved in the emergence of the logical systems and values that will shape adult life. By defining the characteristics of this developmental stage, we identify the kind of approach the product should take towards the child. Next, we identify the type of play in which user and toy will interact and, finally, which type of product will be considered, based on the list of toys suitable for this age.
+H2@36,375: THE BUILDABLE VEHICLE
+P@36,393: It combines activity play and manipulative play. The product is now defined by type, but it is not yet possible to know how it will meet the requirements of environmental sustainability.
+
+## p108
+H2@293,812: 111
+H1@229,705: VEHICLE
+H3@256,748: BUILDABLE
+H1@231,456: CHILDREN
+H3@273,498: 6-8 YEARS
+H3@109,289: CHARACTERISTICS CONSIDERED
+H3@386,308: PLAY
+H3@371,109: TOY
+L10@204,178: CONCENTRATION
+L10@331,204: ACTIVITY
+L10@65,157: INTUITION ADVANCED LOGIC
+L10@449,204: MANIPULATION
+H3@322,155: VEHICLES
+H3@437,156: CONSTRUCTION
+
+## p109
+H2@36,197: EXPLICIT AND IMPLICIT NEEDS
+P@36,216: The needs are defined in line with the problems identified in the research phase through the analysis of the sustainability factors of the products considered. To these we added the themes, discussed at length, of acquiring and being informed about the product. In particular, the toy must be able to teach children respect for products and the ability to repair or modify them when they break or are no longer used, instead of throwing them away. It must also encourage giving and charity, which already happen in schools, although schools' play needs often do not match the types of products that parents and children tend to give away, which are often seasonal toys.
+H2@36,387: REQUIREMENTS AND PERFORMANCE
+P@36,405: At this point we define the toy's requirements with respect to explicit needs (upper chart) and implicit needs (lower chart), which are then translated into performance specifications, highlighting the product's characteristics with respect to the sustainability factors identified earlier.
+H2@293,812: 112
+H1@32,61: NEEDS SYSTEM
+H3@32,104: DEFINITION OF REQUIREMENTS AND PERFORMANCE
+
+## p110
+H2@293,812: 113
+H3@106,111: INTEGRATION
+H3@261,61: DONATION
+H3@57,203: MANIPULATION
+H3@54,317: LOCALISATION
+H3@438,195: COMPLIANCE
+H3@114,435: ASSESSMENT
+H3@394,436: UNDERSTANDABILITY
+H3@437,328: FLEXIBILITY
+H3@395,94: INDEPENDENCE
+L8@438,212: Use of materials and | energy supply that | meet eco-sustainability criteria
+L8@257,77: Keep the product in | circulation until it is | completely broken
+L8@128,128: Extend the life | of the packaging
+L8@71,219: Teach respect for | products and repair to | extend their life
+L8@82,456: Enable users to make informed purchases
+L8@395,456: Strengthen information | on eco-sustainability and | safety
+L8@61,334: Reduce the distance between | those involved in production and | distribution
+L8@437,344: Encourage passing on between | different types of users
+L8@396,111: Independent, modular | components for easier | disposal and | product variants
+L8@105,605: Ease of disposal
+L8@105,783: Ease of disposal
+L8@415,783: Ensure the child's safety and | health
+L8@415,604: Ensure the child's safety and | health
+H3@415,585: SAFETY
+H3@415,767: SAFETY
+H3@60,585: REPROCESSABILITY
+H3@60,767: REPROCESSABILITY
+H3@77,36: REQUIREMENTS
+H3@77,513: REQUIREMENTS
+L11@77,58: Explicit needs
+L11@77,535: Implicit needs
+
+## p111
+H2@293,812: 114
+H3@128,197: MANIPULATION
+H3@128,127: INTEGRATION
+H3@128,653: INDEPENDENCE
+H3@128,420: ASSESSMENT
+H3@128,552: COMPLIANCE
+H3@128,483: FLEXIBILITY
+L10@307,552: Powered by mechanical winding or by
+L10@307,564: the elements: water, wind...
+L10@307,585: Use of certified materials | If using secondary raw material, choose
+L10@307,617: the one with the highest recycling rate
+L10@307,484: If partly broken, the remaining
+L10@307,496: components become another toy
+L10@307,516: Both a vehicle and a construction system
+L10@307,199: The product takes itself apart at
+L10@307,211: each use and must be reassembled to play
+L10@307,231: Combine the components correctly
+L10@307,243: in order to use it
+L10@307,264: It works only after
+L10@307,276: the components have been adjusted
+L10@307,130: Becomes an obstacle/ramp on the track | Tool for customising the product
+L10@307,657: Modular, interlocking, stand-alone
+L10@307,669: components
+L10@307,690: Use of simple joints to make
+L10@307,702: disassembly easier
+L10@307,422: Objective demonstration of the
+L10@307,434: gestures the product calls for
+L10@307,454: Testing methods through the packaging
+H3@128,36: DONATABILITY
+L10@307,38: Give the product a neutral look
+L10@307,50: to leave room for interpretation
+L10@307,70: D
+L10@307,70: Adaptable to different play purposes | Transformation into a construction system
+L8@128,53: Provide for use in school | settings
+L8@128,143: The packaging becomes an active part of play
+L8@128,213: Repair objects | before they are disposed of
+H3@128,310: LOCALISATION
+L10@307,312: Use secondary raw material from
+L10@307,324: the geographical area concerned and with the highest recycling rate
+L10@307,357: Raw materials, dyes, additives
+L10@307,369: and mechanical components not made in-house must come from the geographical area concerned
+L8@128,328: Sourcing resources | in the same place as production | and distribution
+L8@128,436: Buy with awareness of the | product's real quality
+L8@128,499: Offer various ways to play
+L8@128,568: Use of eco-sustainable | energy and materials
+L8@128,670: Components independent | of the product
+L8@128,742: Make materials and | disposal methods | understandable
+L10@307,726: Disposal method shown
+L10@307,738: on each component
+L10@307,758: Packaging carries a
+L10@307,770: qualitative information table listing the materials used and disposal methods
+H3@128,727: UNDERSTANDABILITY
+
+## p112
+H2@293,812: 115
+L10@328,292: There must be no elements that
+L10@328,304: could put the child at risk; for specific performance requirements refer to the EN 71 standard.
+L10@328,349: Identify and eliminate weak points
+L10@328,361: prone to breaking that could put the child at risk
+H3@148,37: REPROCESSABILITY
+L10@328,38: Use raw materials that match the
+L10@328,50: types recycled in the product's destination area
+L8@148,56: Help users dispose of the product correctly
+H3@148,199: SAFETY
+L10@328,200: There must be no materials that
+L10@328,212: could put the child at risk; for specific performance requirements refer to the EN 71 standard, and for additives, heavy metals and fragrances follow the SWAN standards.
+L10@328,96: Cardboard (FSC) only | Minimise the material used | Minimise surface
+L10@328,149: treatments
+L8@148,219: Ensure the child's safety and security
+
+## p114
+H1@120,538: CONCEPT AND ASSESSMENT
+H3@166,580: MULTI-PLAY BUILDABLE VEHICLE
+
+## p115
+H2@293,812: 118
+H1@36,58: CONCEPT
+H3@36,101: MULTI-PLAY BUILDABLE VEHICLE
+H2@36,195: INTERACTION WITH THE CHILD
+P@36,214: With the product's performance defined, we can now state how our toy works. The concept is the <i>"multi-play buildable vehicle"</i>, which offers two ways of using it: activity play, by playing with it as a vehicle, and manipulative play, by using the non-mechanical components as a construction system. The packaging becomes part of the toy as a ramp from which the vehicle, once wound up, can jump. On landing, the components take themselves apart, giving the user the chance to put the pieces back together and play again. The child's education in sustainability lies in the act of reassembling the product, which leads them to look after the product as something that benefits play and therefore themselves. It is very important to stress that the components must be few in number and easily recognisable, so as not to frustrate the child.
+H2@36,443: ACQUISITION
+P@36,461: When buying, parents must be able to judge the product as a whole. The packaging must therefore let them interact with the product to understand its quality. As for the purchasing decision, it is essential to reduce the inferences consumers draw from brand image or their prejudices about the product. Hence the need for an informative quality label describing, in order of importance, its safety and environmental characteristics, the materials used and the intended method of disposal.
+H2@36,618: THE PARENT'S ROLE
+P@36,636: If the mechanical part breaks, or the child loses interest on moving to another stage of development, the product can be disposed of completely and then reprocessed, thanks to the complete disassemblability of the mechanical part, which, like the non-mechanical components, is fully reprocessable and compatible with the recycling systems in the area of distribution. Because the non-mechanical components are independent of the mechanism and can work as a construction system, instead of becoming waste to be reprocessed they can be donated to a school (the first place unused toys are taken). When the toy reaches the end of its life at school too, it can be disposed of easily.
+
+## p116
+H2@293,812: 119
+L8@178,259: Quality | label
+L8@424,115: Becomes a | launch ramp
+L8@495,107: When launched | from the | ramp, it | comes apart and | must be rebuilt | to play | again
+L8@354,43: Vehicle | powered | by manual | mechanical | winding
+L8@354,106: With the | mechanical | component | removed, the | construction | system | remains
+L8@111,501: The mechanical part | is fully | disassemblable and | reprocessable, compatible | with the recycling systems | in the area. | The same applies | to the non- | mechanical parts
+L8@111,609: Once the | mechanical | component is | disposed of, | the rest can | be donated | to a school | as a construction | system
+L8@454,647: The construction | system is | single-material | and suited | to the | disposal systems | in the | area
+L8@178,188: Allows a preliminary | trial of the | product to assess | its quality
+L10@348,32: VEHICLE
+L10@348,94: CONSTRUCTION
+L10@105,490: DISPOSAL
+L10@105,596: DONATION
+L10@448,634: REPROCESSING
+H3@371,789: REPROCESSING
+L10@492,81: TEACHES | REPAIR
+H3@57,280: ACQUISITION
+H3@418,285: INTERACTION | WITH THE CHILD
+H3@145,388: PARENT'S | ROLE
+
+## p117
+H2@293,812: 120
+H1@32,58: ASSESSMENT
+H3@32,101: MULTI-PLAY BUILDABLE VEHICLE
+H2@36,195: ASSESSMENT
+P@36,214: Assessing the toy against the sustainability factors used in the product analysis shows that they are met. The materials used are easily reprocessable, sourced from the geographical area where the toy is produced, and <i>SWAN*</i>-certifiable. The packaging is made of <i>FSC</i>-certified material and is single-material, which makes reprocessing simpler, and it becomes part of the interaction between toy and child, extending its life. The vehicle can be fully disassembled, and the components that make up the construction system are modular. The activation energy comes from a manual mechanical winding system that is fully disassemblable and reprocessable. Recycling is encouraged by printing disposal instructions on the surface of the protective and independent components. The possibility of transforming the product for various play functions gives it high flexibility, which extends the toy's life
+L8@440,748: * The term certifiable is | used because environmental | certification takes place | after the product | has been produced
+
+## p118
+H2@293,812: 121
+H3@116,120: PACKAGING
+L11@116,149: FSC certified
+L11@116,175: Single-material
+L11@116,202: Becomes part | of play
+L11@116,241: Recyclable
+H3@60,504: ECO-EDUCATION
+L11@60,537: Teaches repair and recovery
+H3@144,639: ORIGIN AND | DISTRIBUTION
+L11@132,690: Local sourcing of resources, production and distribution
+H3@290,117: LIFE
+L11@265,145: Reprocessability
+L11@294,172: Gift
+H3@383,174: MODULARITY AND | COMPONENTS
+L11@404,221: Ease of disassembly
+L11@443,247: Modularity
+H3@455,504: ENERGY AND | MATERIALS
+L11@433,551: Alternative energy
+L11@428,577: Materials compliant with | SWAN certification
+H3@348,645: FLEXIBILITY
+L11@369,675: Multiform
+L11@370,702: Multi-play
+
+## p120
+H1@208,546: APPENDIX
+H3@192,589: TOYS WORTH MENTIONING
+
+## p121
+H2@293,812: 124
+H1@36,61: MENTIONS
+L8@227,229: www.hape-international.ca
+L8@227,248: +3
+L8@227,267: Made in China
+L10@227,286: Bamboo - Longevity
+L8@227,420: www.bilibo.com
+L8@227,440: +2
+L8@227,459: Designer | Alex Hochstrasser
+L8@227,488: Made in China
+L10@227,507: HD polyethylene - High play flexibility
+L8@227,625: www.everearthglobal.com
+L8@227,645: +5
+L8@227,664: Made in China
+L10@227,683: TPU thermoplastic polyurethane
+H3@227,206: TOTTER TOWER
+H3@227,398: BILIBO
+H3@227,603: DOLPHIN
+
+## p122
+H2@293,812: 125
+H1@57,61: MENTIONS
+L8@251,229: www. piperoid.jp
+L8@251,248: +8
+L8@251,267: Made in Japan
+L10@251,286: Interlocking paper tubes - Highly flexible
+L8@251,420: www.bioloid.it
+L8@251,440: +9
+L10@251,459: Interchangeable components
+L8@251,625: www.ecoboo.co.uk
+L8@251,645: +3
+L8@251,664: Made in China
+L10@251,683: Bamboo - fast-renewable raw material
+H3@251,206: PIPEROID
+H3@251,398: BIOLOID
+H3@251,603: TRAINING BIKE
+
+## p126
+L12@298,207: THE TOY
+L10@326,227: What is it? | Classification | Eco-sustainability values for toys | the analysis | eco-sustainability factors | products
+L12@298,302: THE RELATIONSHIP WITH THE TOY
+L10@326,322: Distributors | Parents | Children | School
+L12@298,373: QUALITY
+L9@326,393: Quality | Safety | Environmental | Eco-label
+L12@298,439: META-DESIGN ASSESSMENT | CONCEPT AND ASSESSMENT
+H3@299,97: CONTENTS
