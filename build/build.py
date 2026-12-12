@@ -716,7 +716,7 @@ def ch_appendix():
 NAV = [
     ('toy', 'What a toy is', [('#intro', 'Introduction'), ('#classification', 'Definition and classification'), ('#self', 'Self-made toys'), ('#types', 'Thirteen toy types'), ('#factors', 'Seven eco-sustainability factors')]),
     ('children', 'Children and stages of development', [('#play-types', 'Play types'), ('#age-0-2', '0–2 years: sensorimotor stage'), ('#age-2-7', '2–7 years: pre-operational stage'), ('#age-7-12', '7–12 years: concrete operations'), ('#child-relationship', 'How children relate to toys')]),
-    ('relationship', 'Who buys and discards toys', [('#players', 'The players'), ('#distributors', 'Distributors'), ('#parents', 'Parents'), ('#teachers', 'Teachers and school')]),
+    ('relationship', 'Who buys and discards toys', [('#actors', 'Actors overview'), ('#distributors', 'Distributors'), ('#parents', 'Parents'), ('#teachers', 'Teachers and school')]),
     ('quality', 'Quality, safety and labels', [('#quality-types', 'Four kinds of quality'), ('#safety', 'Safety certificates'), ('#environmental', 'Environmental claims'), ('#ecolabels', 'Eco-labels')]),
     ('analysis', '26 toys analysed', [('#overview', 'Overview table')] + [(f'#cat-{slug(c)}', title_case(c)) for c in CATS_ORDER]),
     ('meta', 'Designing the buildable vehicle', [('#identification', 'Target group and product'), ('#needs', 'Needs and requirements'), ('#concept', 'Concept'), ('#assessment', 'Assessment')]),

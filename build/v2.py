@@ -269,9 +269,9 @@ def ch_relationship():
     ], 'How schools dispose of toys.', split=1)
     return f'''
 <section class="chapter c-coral" id="relationship"><div class="wrap"><h2>The relationship between toys and players</h2><p class="lede">How distributors, parents, children and teachers find out about toys, acquire them and get rid of them.</p></div></section>
-<section class="band" id="players"><div class="wrap">
+<section class="band" id="actors"><div class="wrap">
 <div class="cols"><div>{quote(51,"<< There")}<p class="src">Matt Taylor, creator of He-Man© and lecturer in Toy Design at the Otis College of Art and Design, Los Angeles. Interview of 18-12-2007 with Frances Anderton for KCRW Design and Architecture, “The serious business of designing toys”.</p></div>
-<div><h3>The analysis</h3>{p(51,"The following analysis")}{p(51,"These are then described")}<p><b>Information · Acquisition · Disposal</b></p></div></div>
+<div><h3>Actors overview</h3>{p(51,"The following analysis")}{p(51,"These are then described")}<p><b>Information · Acquisition · Disposal</b></p></div></div>
 {actors}</div></section>
 
 <section class="band alt" id="distributors"><div class="wrap"><h3 class="who">Distributors</h3>
