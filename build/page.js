@@ -52,50 +52,45 @@
 }
 
 {
-  const nav = document.querySelector('.toc');
-  const top = [...nav.querySelectorAll('.top a')];
-  const subs = [...nav.querySelectorAll('.sub')];
-  const chs = top.map(a => document.getElementById(a.dataset.ch)).filter(Boolean);
+  const nav = document.querySelector('.side');
+  const tog = nav.querySelector('.tog'), here = nav.querySelector('.here');
+  const chLinks = [...nav.querySelectorAll('a.ch')];
+  const chs = chLinks.map(a => document.getElementById(a.dataset.ch)).filter(Boolean);
   const absTop = el => el.getBoundingClientRect().top + window.scrollY;
-  const navH = () => nav.getBoundingClientRect().height;
-  const showRow = el => { const row = el.parentElement; const l = el.offsetLeft - row.offsetLeft; if (l < row.scrollLeft || l + el.offsetWidth > row.scrollLeft + row.clientWidth) row.scrollLeft = l - 16; };
-  let cur = '', lock = 0;
-  const setChapter = ch => {
-    if (ch === cur) return; cur = ch;
-    for (const a of top) a.classList.toggle('on', a.dataset.ch === ch);
-    for (const s of subs) s.hidden = s.dataset.ch !== ch;
-    const a = top.find(x => x.dataset.ch === ch); if (a) showRow(a);
-  };
+  const isSide = () => matchMedia('(min-width:1000px)').matches;
+  const off = () => isSide() ? 16 : nav.querySelector('.navbar').getBoundingClientRect().height + 10;
+  const vis = a => { if (!isSide()) return; const box = nav.getBoundingClientRect(), r = a.getBoundingClientRect(); if (r.top < box.top + 60 || r.bottom > box.bottom - 20) nav.scrollTop += r.top - box.top - box.height / 3; };
+  const setOpen = o => { nav.classList.toggle('open', o); tog.setAttribute('aria-expanded', o); };
+  tog.addEventListener('click', () => setOpen(!nav.classList.contains('open')));
+  let lock = 0;
   const update = () => {
     if (Date.now() < lock) return;
-    const y = window.scrollY + navH() + 24;
-    let ch = chs[0].id;
+    const y = window.scrollY + off() + 24;
+    let ch = null;
     for (const el of chs) if (absTop(el) <= y) ch = el.id;
-    setChapter(ch);
-    const sub = subs.find(s => !s.hidden); if (!sub) return;
+    for (const a of chLinks) a.classList.toggle('on', a.dataset.ch === ch);
     let best = null;
-    for (const a of sub.querySelectorAll('a')) { const t = document.querySelector(a.getAttribute('href')); if (t && t.offsetParent && absTop(t) <= y) best = a; }
-    for (const a of sub.querySelectorAll('a')) a.classList.toggle('on', a === best);
-    if (best) showRow(best);
+    const li = ch && nav.querySelector(`li.chap[data-ch="${ch}"]`);
+    if (li) for (const a of li.querySelectorAll('ul a')) { const t = document.querySelector(a.getAttribute('href')); if (t && t.offsetParent && absTop(t) <= y) best = a; }
+    for (const a of nav.querySelectorAll('ul a')) a.classList.toggle('on', a === best);
+    const cur = best || chLinks.find(a => a.dataset.ch === ch);
+    here.textContent = cur ? (best ? chLinks.find(a => a.dataset.ch === ch).textContent + ' · ' + best.textContent : cur.textContent) : '';
+    if (cur) vis(cur);
   };
-  const go = (id, chOverride) => {
+  const go = id => {
     const t = document.getElementById(id); if (!t) return;
     if (t.closest('[hidden]') || (t.matches('.catblock') && t.hidden)) { const all = document.querySelector('.filters [data-f=all]'); if (all) all.click(); }
-    const ch = chOverride || (chs.filter(c => absTop(c) <= absTop(t) + 1).pop() || chs[0]).id;
-    setChapter(ch);
-    const y = absTop(t) - navH() - 8;
+    setOpen(false);
+    const chA = nav.querySelector(`a.ch[href="#${id}"]`) || nav.querySelector(`a[href="#${id}"]`)?.closest('li.chap')?.querySelector('a.ch');
+    for (const a of chLinks) a.classList.toggle('on', a === chA);
+    const target = () => Math.max(0, absTop(t) - off());
     lock = Date.now() + 2500;
-    window.scrollTo({ top: Math.max(0, y), behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
-    const fix = n => { const y2 = Math.max(0, absTop(t) - navH() - 8); if (Math.abs(window.scrollY - y2) > 3) window.scrollTo({ top: y2, behavior: 'auto' }); if (n) setTimeout(() => fix(n - 1), 250); else { lock = 0; update(); } };
+    window.scrollTo({ top: target(), behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+    const fix = n => { const y2 = target(); if (Math.abs(window.scrollY - y2) > 3) window.scrollTo({ top: y2, behavior: 'auto' }); if (n) setTimeout(() => fix(n - 1), 250); else { lock = 0; update(); } };
     setTimeout(() => fix(3), 900);
   };
-  nav.addEventListener('click', e => {
-    const a = e.target.closest('a'); if (!a) return;
-    e.preventDefault();
-    go(a.getAttribute('href').slice(1), a.dataset.ch);
-  });
-  for (const a of document.querySelectorAll('main a[href^="#"], .disc a[href^="#"], .upd a[href^="#"], .matrix a[href^="#"]')) {
-    a.addEventListener('click', e => { e.preventDefault(); go(a.getAttribute('href').slice(1)); });
+  for (const a of document.querySelectorAll('a[href^="#"]')) {
+    a.addEventListener('click', e => { const id = a.getAttribute('href').slice(1); if (!id || !document.getElementById(id)) return; e.preventDefault(); go(id); });
   }
   let tick = false;
   window.addEventListener('scroll', () => { if (!tick) { tick = true; requestAnimationFrame(() => { tick = false; update(); }); } }, { passive: true });

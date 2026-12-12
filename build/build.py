@@ -725,9 +725,12 @@ NAV = [
 
 
 def nav_html():
-    top = ''.join(f'<a href="#{k}" data-ch="{k}">{esc(t)}</a>' for k, t, _ in NAV)
-    subs = ''.join(f'<div class="sub scroll" data-ch="{k}"{"" if i == 0 else " hidden"}>' + ''.join(f'<a href="{h}">{esc(t)}</a>' for h, t in ss) + '</div>' for i, (k, t, ss) in enumerate(NAV) if ss)
-    return f'<nav class="toc" aria-label="Contents"><div class="wrap"><div class="top scroll">{top}</div>{subs}</div></nav>'
+    li = ''
+    for k, t, ss in NAV:
+        sub = ''.join(f'<li><a href="{h}">{esc(x)}</a></li>' for h, x in ss if h != f'#{k}')
+        li += f'<li class="chap" data-ch="{k}"><a class="ch" href="#{k}" data-ch="{k}">{esc(t)}</a>' + (f'<ul>{sub}</ul>' if sub else '') + '</li>'
+    return f'''<nav class="side" aria-label="Contents"><div class="navbar"><button type="button" class="tog" aria-expanded="false" aria-controls="toclist">Contents</button><span class="here"></span></div>
+<div class="toclist" id="toclist"><a class="home" href="#top">The eco-sustainability of toys</a><ol>{li}</ol></div></nav>'''
 
 
 exec(open('build/v2.py').read())
@@ -750,7 +753,9 @@ out = f'''<!DOCTYPE html>
 </head>
 <body>
 {SPRITE}
-<header class="hero"><div class="wrap hero-in">
+{nav_html()}
+<div class="main">
+<header class="hero" id="top"><div class="wrap hero-in">
 <div class="hero-tx">
 <h1>The eco-sustainability of toys</h1>
 <p class="sub">Meta-design analysis and assessment</p>
@@ -759,7 +764,7 @@ out = f'''<!DOCTYPE html>
 </div>
 <div class="hero-pic">{HERO_SVG}</div>
 </div></header>
-{nav_html()}
+
 <style>{CSS_BODY}</style>
 <section class="disc"><div class="wrap"><p><b>Please note.</b> This thesis was researched and written in 2009–2010. Most of the information in it, including regulations, standards, statistics, companies, products, prices and websites, dates from that time and should be updated before it is relied on. Known changes are listed in <a href="#updates">What has changed since 2010</a> at the end.</p></div></section>
 {ch_toy()}
@@ -773,6 +778,7 @@ out = f'''<!DOCTYPE html>
 <div class="upds">{updates()}</div>
 </div></section>
 <footer class="foot"><div class="wrap"><p><b>The eco-sustainability of toys: meta-design analysis and assessment.</b> Franco Donati.</p><p class="cred">Bachelor's thesis in Industrial Design, Politecnico di Torino, academic year 2009–2010. Supervisor: Paolo Tamborrini.</p><p>English translation of the original Italian edition, redesigned as a web page. Product photos come from the original thesis; prices, websites and product status are as found in 2010.</p></div></footer>
+</div>
 <script>
 for(const c of document.querySelectorAll('.stack td:not([data-l])')){{let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}
 {JS}
