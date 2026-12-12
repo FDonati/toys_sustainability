@@ -59,7 +59,15 @@
   const absTop = el => el.getBoundingClientRect().top + window.scrollY;
   const isSide = () => matchMedia('(min-width:1000px)').matches;
   const off = () => isSide() ? 16 : nav.querySelector('.navbar').getBoundingClientRect().height + 10;
-  const vis = a => { if (!isSide()) return; const box = nav.getBoundingClientRect(), r = a.getBoundingClientRect(); if (r.top < box.top + 60 || r.bottom > box.bottom - 20) nav.scrollTop += r.top - box.top - box.height / 3; };
+  let userNav = 0;
+  for (const ev of ['wheel', 'touchmove', 'pointerdown']) nav.addEventListener(ev, () => { userNav = Date.now() + 4000; }, { passive: true });
+  const vis = a => {
+    if (!isSide() || Date.now() < userNav) return;
+    const box = nav.getBoundingClientRect(), r = a.getBoundingClientRect();
+    if (r.top < box.top + 80 || r.bottom > box.bottom - 40) nav.scrollTo({ top: nav.scrollTop + r.top - box.top - box.height / 3, behavior: 'smooth' });
+  };
+  let openCh = null;
+  const expand = ch => { if (ch === openCh) return; openCh = ch; for (const li of nav.querySelectorAll('li.chap')) li.classList.toggle('open', li.dataset.ch === ch); };
   const setOpen = o => { nav.classList.toggle('open', o); tog.setAttribute('aria-expanded', o); };
   tog.addEventListener('click', () => setOpen(!nav.classList.contains('open')));
   let lock = 0;
@@ -69,6 +77,7 @@
     let ch = null;
     for (const el of chs) if (absTop(el) <= y) ch = el.id;
     for (const a of chLinks) a.classList.toggle('on', a.dataset.ch === ch);
+    expand(ch || chLinks[0].dataset.ch);
     let best = null;
     const li = ch && nav.querySelector(`li.chap[data-ch="${ch}"]`);
     if (li) for (const a of li.querySelectorAll('ul a')) { const t = document.querySelector(a.getAttribute('href')); if (t && t.offsetParent && absTop(t) <= y) best = a; }
@@ -83,6 +92,7 @@
     setOpen(false);
     const chA = nav.querySelector(`a.ch[href="#${id}"]`) || nav.querySelector(`a[href="#${id}"]`)?.closest('li.chap')?.querySelector('a.ch');
     for (const a of chLinks) a.classList.toggle('on', a === chA);
+    if (chA) expand(chA.dataset.ch);
     const target = () => Math.max(0, absTop(t) - off());
     lock = Date.now() + 2500;
     window.scrollTo({ top: target(), behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
