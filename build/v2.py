@@ -392,3 +392,34 @@ def ch_meta():
 {cycle}</div></section>
 <section class="band alt" id="assessment"><div class="wrap"><h3>Assessment</h3><div class="narrow">{p(117,"Assessing the toy against")}</div>{ahub}
 {note("* The term certifiable is used because environmental certification takes place after the product has been produced")}</div></section>'''
+
+
+# ---------------------------------------------------------------- children as its own chapter
+_rel_full = ch_relationship
+
+
+def _split_rel():
+    s = _rel_full()
+    a = s.index('<section class="band alt" id="children">')
+    b = s.index('<section class="band" id="teachers">')
+    return s[:a] + s[b:].replace('<section class="band" id="teachers">', '<section class="band alt" id="teachers">', 1), s[a:b]
+
+
+def ch_relationship():
+    return _split_rel()[0]
+
+
+def ch_children():
+    c = _split_rel()[1]
+    c = c.replace('<section class="band alt" id="children"><div class="wrap"><h3 class="who">Children</h3>', '<section class="band" id="stages"><div class="wrap">')
+    ids = [('<h4>Stages of development</h4>', 'Stages of development', 'stages-h'),
+           ('<h4>Play types</h4>', 'Play types', 'play-types'),
+           ('<h4>0–2 years: the sensorimotor stage</h4>', '0–2 years: the sensorimotor stage', 'age-0-2'),
+           ('<h4>2–7 years: the pre-operational stage and suitable toys</h4>', '2–7 years: the pre-operational stage and suitable toys', 'age-2-7'),
+           ('<h4>7–12 years: the concrete operational stage and suitable toys</h4>', '7–12 years: the concrete operational stage and suitable toys', 'age-7-12'),
+           ('<h4>2–12 years: relationship with the toy</h4>', '2–12 years: relationship with the toy', 'child-relationship')]
+    for old, txt, i in ids:
+        assert old in c, old
+        c = c.replace(old, f'<h3 id="{i}" class="sech">{txt}</h3>', 1)
+    head = '<section class="chapter c-leaf" id="children"><div class="wrap"><h2>Children and stages of development</h2><p class="lede">How children develop from birth to 12 years, which kinds of play suit each stage, and how children relate to toys.</p></div></section>\n'
+    return head + c

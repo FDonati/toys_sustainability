@@ -715,8 +715,9 @@ def ch_appendix():
 
 NAV = [
     ('toy', 'What a toy is', [('#intro', 'Introduction'), ('#classification', 'Definition and classification'), ('#self', 'Self-made toys'), ('#types', 'Thirteen toy types'), ('#factors', 'Seven eco-sustainability factors')]),
+    ('children', 'Children and stages of development', [('#play-types', 'Play types'), ('#age-0-2', '0–2 years: sensorimotor stage'), ('#age-2-7', '2–7 years: pre-operational stage'), ('#age-7-12', '7–12 years: concrete operations'), ('#child-relationship', 'How children relate to toys')]),
     ('analysis', '26 toys analysed', [('#overview', 'Overview table')] + [(f'#cat-{slug(c)}', title_case(c)) for c in CATS_ORDER]),
-    ('relationship', 'Who buys and discards toys', [('#players', 'The players'), ('#distributors', 'Distributors'), ('#parents', 'Parents'), ('#children', 'Children and development stages'), ('#teachers', 'Teachers and school')]),
+    ('relationship', 'Who buys and discards toys', [('#players', 'The players'), ('#distributors', 'Distributors'), ('#parents', 'Parents'), ('#teachers', 'Teachers and school')]),
     ('quality', 'Quality, safety and labels', [('#quality-types', 'Four kinds of quality'), ('#safety', 'Safety certificates'), ('#environmental', 'Environmental claims'), ('#ecolabels', 'Eco-labels')]),
     ('meta', 'Designing the buildable vehicle', [('#identification', 'Target group and product'), ('#needs', 'Needs and requirements'), ('#concept', 'Concept'), ('#assessment', 'Assessment')]),
     ('appendix', 'Toys worth mentioning', [('#appendix', 'Totter Tower, Bilibo, Dolphin, Piperoid, Bioloid, Training bike')]),
@@ -768,6 +769,7 @@ out = f'''<!DOCTYPE html>
 <style>{CSS_BODY}</style>
 <section class="disc"><div class="wrap"><p><b>Please note.</b> This thesis was researched and written in 2009–2010. Most of the information in it, including regulations, standards, statistics, companies, products, prices and websites, dates from that time and should be updated before it is relied on. Known changes are listed in <a href="#updates">What has changed since 2010</a> at the end.</p></div></section>
 {ch_toy()}
+{ch_children()}
 {ch_analysis()}
 {ch_relationship()}
 {ch_quality()}
